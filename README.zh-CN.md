@@ -1,6 +1,10 @@
 # AlphaFinder Research
 
-[English](README.md) · **简体中文**　|　[中文论文 · PDF](report/AlphaFinder_W1_W2.pdf) · [English paper · PDF](report/AlphaFinder_W1_W2_EN.pdf) · [下载数据集](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [复算步骤](#复算步骤) · [研究引擎](https://github.com/khakhasshi/AlphaFinder/blob/main/README.zh-CN.md)
+> **大语言模型的迭代搜索与因子的样本外表现——来自美股横截面 480 次提案的证据**
+>
+> [**下载中文 PDF**](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.2.0/AlphaFinder_W1_W2.pdf)（15 页）　·　[**Download English PDF**](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.2.0/AlphaFinder_W1_W2_EN.pdf) (16 pages)
+
+[English](README.md) · **简体中文**　|　[下载数据集](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [复算步骤](#复算步骤) · [研究引擎](https://github.com/khakhasshi/AlphaFinder/blob/main/README.zh-CN.md)
 
 [![Checks](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml/badge.svg)](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml)
 [代码 MIT](LICENSE) · [研究成果 CC BY 4.0](DATA-LICENSE.md)

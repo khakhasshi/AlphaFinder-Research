@@ -1,6 +1,10 @@
 # AlphaFinder Research
 
-**English** · [简体中文](README.zh-CN.md)　|　[English paper · PDF](report/AlphaFinder_W1_W2_EN.pdf) · [中文论文 · PDF](report/AlphaFinder_W1_W2.pdf) · [Dataset ZIP](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [Reproduce](#reproduce) · [Engine](https://github.com/khakhasshi/AlphaFinder)
+> **Iterative Search by Large Language Models and Out-of-Sample Factor Performance**
+>
+> [**Download English PDF**](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.2.0/AlphaFinder_W1_W2_EN.pdf) (16 pages)　·　[**下载中文 PDF**](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.2.0/AlphaFinder_W1_W2.pdf)（15 页）
+
+**English** · [简体中文](README.zh-CN.md)　|　[Dataset ZIP](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [Reproduce](#reproduce) · [Engine](https://github.com/khakhasshi/AlphaFinder)
 
 [![Checks](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml/badge.svg)](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml)
 [MIT code](LICENSE) · [CC BY 4.0 study](DATA-LICENSE.md)
