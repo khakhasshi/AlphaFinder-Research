@@ -1,6 +1,6 @@
 # AlphaFinder Research
 
-[English](README.md) · **简体中文**　|　[中文预印本 · 10 页](report/AlphaFinder_W1_W2.pdf) · [下载数据集](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [复算步骤](#复算步骤) · [研究引擎](https://github.com/khakhasshi/AlphaFinder/blob/main/README.zh-CN.md)
+[English](README.md) · **简体中文**　|　[中文论文 · PDF](report/AlphaFinder_W1_W2.pdf) · [English paper · PDF](report/AlphaFinder_W1_W2_EN.pdf) · [下载数据集](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [复算步骤](#复算步骤) · [研究引擎](https://github.com/khakhasshi/AlphaFinder/blob/main/README.zh-CN.md)
 
 [![Checks](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml/badge.svg)](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml)
 [代码 MIT](LICENSE) · [研究成果 CC BY 4.0](DATA-LICENSE.md)

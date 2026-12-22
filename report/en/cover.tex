@@ -1,0 +1,25 @@
+\begin{center}
+{\fontsize{20}{25}\selectfont\bfseries Iterative Search by Large Language Models\\[3pt]
+and Out-of-Sample Factor Performance\par}
+\vspace{6pt}
+{\large Evidence from 480 US Equity Factor Proposals\par}
+\byline
+\end{center}
+
+\begin{paperabstract}
+Does giving a language model more attempts to design equity factors improve its stock rankings out of sample? Eight models each submitted 30 momentum and 30 reversal formulas, producing 16 adaptive search paths. Of 480 proposals, 61 cleared the development screens and 29 passed the holdout test. Six of these 29 earned positive annualized returns at an assumed cost of five basis points per side.
+
+\par\smallskip\noindent
+The three successive ten-round blocks produced 6, 11 and 12 new holdout passes. In each block, only two remained profitable after costs. When we selected the formula with the highest validation rank correlation in each run, extending the budget from 10 to 30 rounds raised the mean holdout correlation by 0.00237 (paired 95\% interval across dates, $[0.00080,\,0.00389]$). The gain in annualized net return was 0.39 percentage points ($[-0.26,\,1.01]$). Expanding random subsets of the final candidate pool produced a comparable gain in ranking accuracy. Extra search opportunities improved the selected rankings in this sample, but the design cannot isolate the contribution of feedback.
+\par\medskip
+\noindent\textbf{Keywords}\quad Language models, equity factors, search, multiple testing, trading costs
+\end{paperabstract}
+
+\section{Introduction}
+
+A researcher who tests thirty stock-ranking formulas has more chances to find a useful signal than one who tests ten. A rising cumulative count of successful proposals tells us little about whether the later proposals improved. Even if the quality distribution stays fixed, a researcher can make a better selection from a larger pool. A revision that improves ranking accuracy can also reduce net returns if it raises turnover.
+
+\newpage
+Researchers have optimized the joint performance of formula collections \cite{yu} and constrained similarity and complexity to guide language models \cite{tang}. How much is another round of search worth? Repeated tests raise the chance of spurious discoveries \cite{white,harvey}, and trading costs change the economic interpretation of return anomalies \cite{novy}. We retain failed proposals and distinguish development screens, holdout tests and cost adjustments.
+
+We measure proposal yield by counting new successes in equal blocks. We assess revisions using reported parent links to track repeated errors and changes in predictive accuracy within families. Finally, we select one formula per run at each budget using the same validation rule to assess the benefit of a larger pool.

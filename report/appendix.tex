@@ -20,30 +20,10 @@
 \caption{30 轮相对 10 轮的首选结果差异对区块长度的敏感性}
 \begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}rrcrc@{}}\toprule
 区块长度（日） & IC 差 & 95\% 区间 & 净年化差 & 95\% 区间\\\midrule
-10&0.00237&$[0.00086,\,0.00389]$&0.39&$[-0.24,\,1.00]$\\
-20&0.00237&$[0.00080,\,0.00389]$&0.39&$[-0.26,\,1.01]$\\
-60&0.00237&$[0.00118,\,0.00355]$&0.39&$[-0.16,\,0.92]$\\\bottomrule
+\tbl{sensitivity}
+\bottomrule
 \end{tabular*}
 \notes{注：净年化差以百分点表示。每种区块长度均在相同的 620 个信号日上配对重抽 10,000 次。}
 \end{table}
 
-\subsection{复算路径}
-在公开仓库根目录执行 \texttt{uv run --locked python verify.py --reproduce}，可核对原始公开记录、重建统计表并与存档结果比较。再执行 \texttt{python3 scripts/preprint.py --check}，可核对本稿从数据表生成的图形和表格。提案编号由表~\ref{tab:model} 中的模型代码、任务代码与提交轮次组成。完整公式保存在 \texttt{data/trials.csv}，成本与判定保存在 \texttt{data/admissions.csv}，配对区间见 \texttt{study/tables/intervals.csv}。
-
-\newcommand{\catalogue}[2]{
-\begin{center}
-\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.09}
-\captionsetup{hypcap=false}\captionof{table}{#2}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}\toprule
-编号 & 方向 & L2 IC & L3 IC & $t_5$ & 毛年化 & 净年化 & $q$ & 通过\\\midrule
-\tbl{#1}
-\bottomrule
-\end{tabular*}
-\notes{注：方向为乘在原始公式上的符号。$t_5$ 为五阶稳健统计量，$q$ 为 61 项共同调整的 BH 值。毛、净年化均以百分数表示，净年化采用单边 5 bp。表中 IC 按重放精度展示，判定按式~\eqref{eq:pass} 的存档值执行。}
-\end{center}}
-\clearpage
-\section{动量任务的完整留出结果}
-\catalogue{W1}{W1 的 34 个晋级项}
-\clearpage
-\section{反转任务的完整留出结果}
-\catalogue{W2}{W2 的 27 个晋级项}
+\allresults

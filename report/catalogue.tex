@@ -1,0 +1,24 @@
+\newcommand{\catalogue}[2]{%
+\begin{center}
+\linespread{1.24}\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.38}
+\captionsetup{hypcap=false}\captionof{table}{#2}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}\toprule
+\bilingual{编号}{Trial} & \bilingual{方向}{Sign} & L2 IC & L3 IC & $t_5$ & \bilingual{毛年化}{Gross} & \bilingual{净年化}{Net} & $q$ & \bilingual{通过}{Pass}\\\midrule
+\tbl{catalogue#1}
+\bottomrule
+\end{tabular*}
+\notes{\bilingual{注：方向为乘在原始公式上的符号。$t_5$ 为五阶稳健统计量，$q$ 为 61 项共同调整的 BH 值。毛、净年化均以百分数表示，净年化采用单边 5 bp。L3 IC 按重放精度展示，通过判定使用式~\eqref{eq:pass} 的存档值。}
+{The sign multiplies the original expression. $t_5$ uses five lags and $q$ is the BH value across all 61 tests. Gross and net annualized returns are percentages. Net returns assume 5 bp per side. L3 IC uses replay precision. The verdict uses archived values in equation~\eqref{eq:pass}.}}
+\end{center}}
+\newcommand{\allresults}{%
+\clearpage
+\section{\bilingual{全部晋级提案的留出结果}{Holdout results for all admitted proposals}}
+\bilingual{每个模型的两项任务列在同一页。W1 为动量，W2 为反转。编号末两位为提交轮次。}{The two tasks for each model appear together. W1 denotes momentum and W2 denotes reversal. The final two digits identify the round.}
+\catalogue{1}{GPT-6.3 Astra \bilingual{与}{and} GPT-6.2 Astra}
+\clearpage
+\subsection*{\bilingual{留出结果（续）}{Holdout results (continued)}}
+\catalogue{2}{GPT-6 Astra, Fable 5.2 \bilingual{与}{and} Fable 5.1}
+\clearpage
+\subsection*{\bilingual{留出结果（续）}{Holdout results (continued)}}
+\catalogue{3}{Opus 5.5, Kimi K3.1 \bilingual{与}{and} Haiku 5.5}
+}

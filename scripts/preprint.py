@@ -27,19 +27,25 @@ def pct(x):
 
 def forest(intervals):
     # The axes use different scales. The row order is shared by the two panels.
-    lines = [r"\begin{tikzpicture}[x=1mm,y=1mm,font=\footnotesize]"]
+    lines = [r"\begin{tikzpicture}[x=.975mm,y=1.14mm,font=\footnotesize]"]
     items = [
-        ("all_select_30-10", "首选，30 轮减 10 轮"),
-        ("all_select_30-20", "首选，30 轮减 20 轮"),
-        ("W1_matched4_21-1", "W1，末段减首段"),
-        ("W2_matched4_21-1", "W2，末段减首段"),
-        ("child-parent", "子项减父项"),
+        ("all_select_30-10", r"\bilingual{首选，30 轮减 10 轮}{Top pick, 30 vs. 10}"),
+        ("all_select_30-20", r"\bilingual{首选，30 轮减 20 轮}{Top pick, 30 vs. 20}"),
+        ("W1_matched4_21-1", r"\bilingual{W1，末段减首段}{W1, late vs. early}"),
+        ("W2_matched4_21-1", r"\bilingual{W2，末段减首段}{W2, late vs. early}"),
+        ("child-parent", r"\bilingual{子项减父项}{Child vs. parent}"),
     ]
     for i, (_, name) in enumerate(items):
         lines.append(rf"\node[anchor=east] at (34,{43 - i * 9}) {{{name}}};")
     for x, metric, scale, unit, title in [
-        (64, "IC", 1000, 2.35, r"秩相关系数差（$\times 10^{-3}$）"),
-        (121, "net5", 100, 5.85, "净年化差（百分点）"),
+        (
+            64,
+            "IC",
+            1000,
+            2.35,
+            r"\bilingual{秩相关系数差（$\times 10^{-3}$）}{IC change ($\times 10^{-3}$)}",
+        ),
+        (121, "net5", 100, 5.85, r"\bilingual{净年化差（百分点）}{Net change (pp)}"),
     ]:
         lines.append(rf"\node at ({x},53) {{{title}}};")
         lines.append(rf"\draw[thin] ({x - 24},2)--({x + 24},2);")
@@ -71,13 +77,13 @@ def forest(intervals):
 
 def scatter(factors):
     parts = [
-        r"\begin{tikzpicture}[x=23mm,y=10mm,font=\footnotesize]",
+        r"\begin{tikzpicture}[x=25mm,y=11mm,font=\footnotesize]",
         r"\draw[->] (0,-2)--(4.45,-2); \draw[->] (0,-2)--(0,4.65);",
         r"\draw[gray,thin] (0,0)--(4.36,0); \draw[dashed] (0,0)--(4.22,4.22);",
         r"\foreach \x in {0,...,4} \draw (\x,-2)--++(0,-.11)node[below]{$\x$};",
         r"\foreach \y in {-2,...,4} \draw (0,\y)--++(-.045,0)node[left]{$\y$};",
-        r"\node[rotate=90] at (-.57,1.25){毛年化收益率（\%）};",
-        r"\node at (2.2,-2.96){单边 5 bp 对应的年化成本（\%）};",
+        r"\node[rotate=90] at (-.57,1.25){\bilingual{毛年化收益率（\%）}{Annualized gross return (\%)}};",
+        r"\node at (2.2,-2.96){\bilingual{单边 5 bp 对应的年化成本（\%）}{Annual cost at 5 bp per side (\%)}};",
     ]
     for r in sorted(factors, key=lambda z: z["passed"]):
         x, y = (
@@ -104,7 +110,26 @@ def generate():
     )
     assert (len(trials), len(a), len(passing), len(net)) == (480, 61, 29, 6)
     yield "scatter", scatter(a)
-    yield "effects", forest(read("study/tables/intervals"))
+    intervals = read("study/tables/intervals")
+    yield "effects", forest(intervals)
+    sensitivity = []
+    for block in ("10", "20", "60"):
+        result = [block]
+        for metric, factor, places in [("IC", 1, 5), ("net5", 100, 2)]:
+            r = next(
+                i
+                for i in intervals
+                if i["comparison"] == "all_select_30-10"
+                and i["metric"] == metric
+                and i["block"] == block
+            )
+            lo, pt, hi = [
+                format(float(r[k]) * factor, f".{places}f")
+                for k in ("low", "estimate", "high")
+            ]
+            result.extend([pt, "$[" + lo + r",\," + hi + "]$"])
+        sensitivity.append(result)
+    yield "sensitivity", rows(sensitivity)
     yield (
         "models",
         rows(
@@ -184,7 +209,12 @@ def generate():
             ]
         ),
     )
-    for w in ["W1", "W2"]:
+    # Keep every model together on one appendix page. Both editions share the rows.
+    for w, codes in [
+        ("catalogue1", ("A63", "A62")),
+        ("catalogue2", ("A60", "F52", "F51")),
+        ("catalogue3", ("O55", "K31", "H55")),
+    ]:
         yield (
             w,
             rows(
@@ -198,10 +228,12 @@ def generate():
                         pct(r["grossAnn"]),
                         pct(r["net5"]),
                         fixed(r["qBH"], 3),
-                        "是" if r["l3Status"] == "PASS" else "否",
+                        r"\bilingual{是}{Yes}"
+                        if r["l3Status"] == "PASS"
+                        else r"\bilingual{否}{No}",
                     ]
                     for r in a
-                    if r["worker"] == w
+                    if r["code"] in codes
                 ]
             ),
         )

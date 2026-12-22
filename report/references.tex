@@ -1,13 +1,24 @@
-\section*{数据与代码可得性}
-\addcontentsline{toc}{section}{数据与代码可得性}
-实验数据与代码见  \url{https://github.com/khakhasshi/AlphaFinder-Research}。个股原始行情、请求与响应正文及私有账本未公开。从价格重建信号需要授权数据。
+\clearpage
+\section*{\bilingual{数据与代码可得性}{Data and code availability}}
+\addcontentsline{toc}{section}{\bilingual{数据与代码可得性}{Data and code availability}}
+\ifEnglish
+The \href{https://github.com/khakhasshi/AlphaFinder-Research}{AlphaFinder-Research repository} contains the proposals, evaluation protocol, daily signal summaries and analysis code. Individual security prices, provider transcripts and private ledgers are excluded. Rebuilding signals from prices requires a matching licensed data snapshot.
+
+Run \texttt{uv run --locked python verify.py --reproduce} at the repository root to verify the public records and compare rebuilt statistics against the archive. Run \texttt{python3 scripts/preprint.py --check} to verify the numerical inputs shared by both editions.
+
+The trial key combines the model code from Table~\ref{tab:model}, task code and submission round. The files \texttt{data/trials.csv}, \texttt{data/admissions.csv} and \texttt{study/tables/intervals.csv} contain expressions, costs and verdicts, and paired intervals, respectively.
+\else
+\href{https://github.com/khakhasshi/AlphaFinder-Research}{AlphaFinder-Research 公开仓库}提供逐轮提案、评估协议、日度统计与分析代码。个股原始行情、请求与响应正文及私有账本未公开。从价格重建信号需要匹配的授权数据。
+
+在公开仓库根目录执行 \texttt{uv run --locked python verify.py --reproduce}，可核对原始公开记录、重建统计表并与存档结果比较。再执行 \texttt{python3 scripts/preprint.py --check}，可核对本稿从数据表生成的图形和表格。提案编号由表~\ref{tab:model} 中的模型代码、任务代码与提交轮次组成。完整公式保存在 \texttt{data/trials.csv}，成本与判定保存在 \texttt{data/admissions.csv}，配对区间见 \texttt{study/tables/intervals.csv}。
+\fi
 
 \begingroup
-\linespread{1.03}\small
+\linespread{1.20}\small
 \begin{thebibliography}{9}
-\setlength{\itemsep}{1pt}
+\setlength{\itemsep}{5pt}
 \setlength{\parsep}{0pt}
-\addcontentsline{toc}{section}{参考文献}
+\addcontentsline{toc}{section}{\bilingual{参考文献}{References}}
 \bibitem{yu} Yu, S., H. Xue, X. Ao, F. Pan, J. He, D. Tu, and Q. He (2023).
 \href{https://arxiv.org/abs/2306.12964}{Generating synergistic formulaic alpha collections via reinforcement learning}.
 \textit{Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining}.

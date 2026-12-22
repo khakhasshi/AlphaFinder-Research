@@ -1,0 +1,117 @@
+\clearpage
+\section{Empirical results}
+
+\subsection{Differences across models and tasks}
+
+The 480 submissions had 450 distinct hashes after removing the overall sign. Of 410 proposals evaluated numerically, 78 reached validation and audit and 61 gained admission (12.7\% of submissions). The 29 holdout passes represent 6.0\% of all proposals and 47.5\% of admissions.
+
+The leading reasons for the 419 rejections were weak training signals (195) and excessive turnover or a low break-even cost (82). Because screening stops at the first failure, we cannot infer how many additional proposals would pass if a screen were removed.
+
+\begin{table}[!htbp]\starttable
+\caption{Search outcomes by model and task}\label{tab:model}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}\toprule
+Model & Code & Admitted & W1 & W2 & Pass & Net $+$ & Dup. & USD\\\midrule
+\tbl{models}
+\midrule Total &&61&16&13&29&6&30&41.04\\\bottomrule
+\end{tabular*}
+\notes{Each model submitted 60 proposals, 30 per task. W1 and W2 count holdout passes. Net $+$ counts passes with $A(5)>0$. Dup. counts rejections for a duplicate sign-invariant hash. The total estimated cost uses unrounded request charges.}
+\end{table}
+
+GPT-6.3 Astra recorded three passes in W1 and five in W2 (Table~\ref{tab:model}). All six passes for Kimi K3.1 came from W1, whereas four of the five for Opus 5.5 came from W2. Fable 5.2 had three passes, two of which remained positive after costs. Haiku 5.5 repeated twelve formulas in sixty attempts. Its only admission failed the holdout. One run per task and model cannot establish a stable ranking of model ability.
+
+Of 34 W1 admissions, 31 received negative signs in training. Fable 5.2 supplied all three positive signs. W1 constrains the theme and lookback but allows a negative sign on trend acceleration, volatility adjustments or price--volume interactions. W1 passes therefore need not imply successful bets on past winners.
+
+\clearpage
+\subsection{New discoveries by round}
+
+\begin{table}[!htbp]\starttable
+\caption{Incremental outcomes by submission round}\label{tab:block}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}\toprule
+Rounds & Evaluated & Duplicates & Admitted & W1 & W2 & Pass & Net $+$\\\midrule
+\tbl{blocks}
+\midrule Total &410&30&61&16&13&29&6\\\bottomrule
+\end{tabular*}
+\notes{Each block contains 160 submissions, including static rejections. W1 and W2 report passes by task. We assign outcomes to the round of submission even though the model did not observe the holdout verdict at that point.}
+\end{table}
+
+Admissions fell from 21 in the first block to 19 in the last. Passes doubled from 6 to 12 (Table~\ref{tab:block}). W1 accounted for five of the additional passes and W2 for one. The fraction of admissions that passed rose from $6/21$ to $12/19$. Meanwhile, duplicate rejections increased from one to 22. Later proposals faced a growing library of existing expressions and fewer reached numerical evaluation.
+
+Only eight runs had admissions in both the first and last blocks. We averaged within each run and then equally across matched runs in each task. All four W1 runs improved their mean holdout IC, by 0.00516 on average. All four W2 runs declined, by 0.00290 on average. Annualized net returns changed by $+1.57$ and $-1.30$ percentage points, respectively. Both return intervals include zero. The comparison excludes eight runs and cannot describe paths with no admissions in one or both of the two blocks.
+
+\subsection{Paired comparisons of revisions}
+
+Of 415 proposals with a reported parent, 281 followed a rejected formula. In the first block, $49/107$ such revisions failed for the same reason as their parent. This fraction fell to $19/88$ in the last block. Yet only seven of those 88 revisions gained admission, and only four passed L3. The other eight passes in the last block descended directly from admitted parents. A change in the first recorded failure can reflect a shift to a different rejection criterion.
+
+Both members gained admission in just 17 parent--child pairs. Nine revisions improved IC and nine improved net returns. Seven improved both. Relative to the parent, the mean IC changed by $-0.00029$ and the annualized net return by $+0.14$ percentage points. Both intervals include zero (Figure~\ref{fig:effects}). The model supplied the parent links and multiple revisions can share a parent. These pairs are selected and dependent.
+
+\clearpage
+\subsection{Validation selection and additional search}
+
+\begin{table}[!htbp]\starttable
+\caption{Selecting one formula per run by validation IC}\label{tab:choice}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrr@{}}\toprule
+Budget & Active & Pass & Net $+$ & Selected IC & Subset IC & Gross & Net\\\midrule
+\tbl{selection}
+\bottomrule
+\end{tabular*}
+\notes{All budgets use 16 runs. Active counts runs with at least one admission. Net $+$ counts selections with $A(5)>0$. Annualized returns are percentages. Empty runs contribute zero. The subset column uses equation~\eqref{eq:random}. Selection uses L2 and scoring uses L3.}
+\end{table}
+
+The mean holdout IC of the validation winners rose from 0.00174 to 0.00411 (Table~\ref{tab:choice}). The first twenty rounds captured about 87\% of this gain. Beyond round 20, only the two Fable 5.2 runs changed their selections. The last ten rounds added 0.13 percentage points of annualized net return, with a 95\% interval of $[-0.08,\,0.34]$ percentage points. The mean net return remained negative at all three budgets.
+
+\begin{figure}[!htbp]\centering
+\tbl{effects}
+\caption{Paired differences in holdout outcomes and 95\% intervals}\label{fig:effects}
+\notes{Dots mark mean differences. Lines show circular bootstrap intervals using 20-day blocks. The dashed lines mark zero. Top-pick comparisons use all 16 runs. Late versus early compares rounds 21--30 with rounds 1--10 for the four matched runs per task. The last row uses 17 admitted pairs. The right axis measures percentage points.}
+\end{figure}
+
+Increasing a random subset from 10 to 30 proposals raised expected IC by 0.00183, comparable in magnitude to the observed increase of 0.00237. The gap reflects proposal order, dependence on prior screens and changes in the share of empty runs. It cannot isolate the effect of learning from feedback.
+
+\clearpage
+\section{Statistical evidence and trading costs}
+
+\subsection{Multiple testing and correlated returns}
+
+Seven of the 29 passes had positive IC statistics above 1.96. After either BH or Bonferroni adjustment across the 61 holdout tests, only A60-W2-13 met the 5\% threshold. Its five-lag $t$ statistic was 3.35, with a two-sided $p$ value of 0.000805 and an adjusted value of about 0.0491. With twenty lags the statistic fell to 3.29 and the Bonferroni-adjusted value rose to approximately 0.061. Its annualized return was 3.57\% gross and $-0.33\%$ net. The inference depends on the covariance specification, and the signal did not cover the assumed costs.
+
+Dependence also affects the interpretation of the pass count. Let $\lambda_k$ denote the eigenvalues of the correlation matrix for the 29 passing signals, using five-period gross returns from the earliest feasible rebalancing date. The first principal component accounted for 37.2\% of total variation. The effective dimension $(\sum_k\lambda_k)^2/\sum_k\lambda_k^2$ was 5.34. This measures co-movement in returns and cannot replace the number of hypotheses in a multiple-testing correction. Screening correlations within runs during training leaves scope for correlated holdout returns across models and tasks.
+
+\subsection{Sensitivity to costs and market periods}
+
+At one-way costs of 0, 1.5, 3, 5 and 10 bp, the number of original passes with positive net returns fell from 29 to 24, 19, 6 and 2, respectively. Figure~\ref{fig:cost} compares annualized gross returns with costs implied by each signal's turnover. For example, A63-W1-13 passed with a holdout IC of 0.00503 and an annualized gross return of 0.51\%. Its break-even cost was only 1.17 bp per side. At 5 bp the annualized net return fell to $-1.68\%$.
+
+Only F52-W1-25 remained positive in both subperiods (Table~\ref{tab:net}). All six full-period winners had individual date-resampling intervals for net returns that included zero.
+
+\clearpage
+\begin{figure}[!htbp]\centering
+\tbl{scatter}
+\caption{Gross returns and estimated costs for all 61 admissions}\label{fig:cost}
+\notes{Filled markers denote passes. Open markers denote failures. The horizontal axis is $A(0)-A(5)$ and the vertical axis is $A(0)$. Points above the dashed line have positive net returns. Vertical dispersion at a given cost reflects differences in gross returns at similar turnover.}
+\end{figure}
+
+\begin{table}[!htbp]\starttable
+\caption{All positive net returns at a one-way cost of 5 bp}\label{tab:net}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+Trial & L3 IC & Gross & Break-even & Net & 2022--23 & 2024 H1\\\midrule
+\tbl{survivors}
+\bottomrule
+\end{tabular*}
+\notes{Break-even costs are one-way basis points. Returns are annualized percentages. The final two columns use 501 and 119 signal dates, respectively, with full-sample mean turnover. Both columns report annualized net rates.}
+\end{table}
+
+The two formulas that remained positive at 10 bp came from the same trend family. F52-W1-25 extended the window for the log-price slope and goodness of fit from 120 to 250 periods relative to round 2. It retained the 21-period delay and 60-period volatility adjustment. Annualized net return rose from 1.40\% to 3.52\%, but the correlation between their gross spreads was approximately 0.86. Counting both as independent discoveries would overstate diversity.
+
+\clearpage
+\subsection{Non-overlapping portfolio returns}
+
+As a check on rolling five-period averages, we formed a portfolio of all 61 admissions without filtering on L3 outcomes. Each run received a weight of $1/16$, equally divided among its admissions. Empty runs held cash at zero interest. We reset weights every five trading days and charged costs separately for each factor without internal netting. We kept only complete open-to-open holding periods and varied the initial rebalancing date to produce five paths.
+
+From the earliest start, the cumulative gross return was 0.71\%. At 5 bp per side, the cumulative net return was $-5.05\%$ and the maximum drawdown was $-5.13\%$. Across the five starts, cumulative net returns ranged from $-6.10\%$ to $-0.75\%$, with a median of $-1.55\%$. These paths share a market sample and measure sensitivity to execution dates.
+
+\section{Discussion and conclusion}
+
+With a larger budget, formulas selected by validation IC ranked stocks more accurately on average in the holdout. Each ten-round block nevertheless produced the same number of passes with positive net returns. In momentum, some revisions reduced turnover by lengthening the lookback window. In reversal, some improvements in IC were too small to cover trading costs. The value of additional search depends on how the researcher selects and implements signals.
+
+Three limitations matter. First, we observe one adaptive trajectory per model and task. Screening changes the subsequent search space and leaves rejected candidates without holdout scores. Second, researchers had inspected some holdout outcomes, and model pretraining may have included information about the sample period. Third, overlapping labels at the training boundary, historical industry classifications, data availability at delisting and the turnover proxy can affect returns. The results describe this campaign and do not establish a stable model ranking or live profitability.
+
+A causal study would randomly assign feedback conditions within each model, task and budget. Independent runs would start with empty histories under full feedback, duplicate information alone or no prior feedback. Each run would freeze a preferred formula and its direction at rounds 10, 20 and 30, then receive scores on a fresh period after all searches end. Splitting labels by exit date, modeling tradability and borrowing constraints, and reporting the distribution across independent runs would help separate search uncertainty from market uncertainty.

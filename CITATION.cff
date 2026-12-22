@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this repository and release when using its code or results."
 title: "AlphaFinder-Research"
-version: "0.1.2"
+version: "0.2.0"
 authors:
   - name: "AlphaFinder contributors"
 repository-code: "https://github.com/khakhasshi/AlphaFinder-Research"
@@ -11,4 +11,4 @@ preferred-citation:
   authors:
     - family-names: "JIANG"
       given-names: "JINGZHE"
-  url: "https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.2/AlphaFinder_W1_W2.pdf"
+  url: "https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.2.0/AlphaFinder_W1_W2.pdf"

@@ -1,10 +1,10 @@
-\begin{tikzpicture}[x=1mm,y=1mm,font=\footnotesize]
-\node[anchor=east] at (34,43) {首选，30 轮减 10 轮};
-\node[anchor=east] at (34,34) {首选，30 轮减 20 轮};
-\node[anchor=east] at (34,25) {W1，末段减首段};
-\node[anchor=east] at (34,16) {W2，末段减首段};
-\node[anchor=east] at (34,7) {子项减父项};
-\node at (64,53) {秩相关系数差（$\times 10^{-3}$）};
+\begin{tikzpicture}[x=.975mm,y=1.14mm,font=\footnotesize]
+\node[anchor=east] at (34,43) {\bilingual{首选，30 轮减 10 轮}{Top pick, 30 vs. 10}};
+\node[anchor=east] at (34,34) {\bilingual{首选，30 轮减 20 轮}{Top pick, 30 vs. 20}};
+\node[anchor=east] at (34,25) {\bilingual{W1，末段减首段}{W1, late vs. early}};
+\node[anchor=east] at (34,16) {\bilingual{W2，末段减首段}{W2, late vs. early}};
+\node[anchor=east] at (34,7) {\bilingual{子项减父项}{Child vs. parent}};
+\node at (64,53) {\bilingual{秩相关系数差（$\times 10^{-3}$）}{IC change ($\times 10^{-3}$)}};
 \draw[thin] (40,2)--(88,2);
 \draw[dashed,gray] (64,2)--(64,47);
 \draw (40.5,2)--(40.5,1) node[below] {$\scriptstyle -10$};
@@ -17,7 +17,7 @@
 \draw[semithick] (65.851,25)--(85.76,25);\fill (76.116,25) circle (0.9);
 \draw[semithick] (47.912,16)--(66.624,16);\fill (57.178,16) circle (0.9);
 \draw[semithick] (59.515,7)--(66.997,7);\fill (63.32,7) circle (0.9);
-\node at (121,53) {净年化差（百分点）};
+\node at (121,53) {\bilingual{净年化差（百分点）}{Net change (pp)}};
 \draw[thin] (97,2)--(145,2);
 \draw[dashed,gray] (121,2)--(121,47);
 \draw (97.6,2)--(97.6,1) node[below] {$\scriptstyle -4$};

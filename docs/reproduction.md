@@ -14,17 +14,22 @@ Use the commands in the [README](../README.md#reproduce) from the repository roo
 
 CSV comparison uses relative tolerance 1e-8 and absolute tolerance 1e-10. TeX exhibits are compared as text. The main study uses 5,000 synchronous moving-block draws. The extension uses 10,000 draws for paired comparisons. Each conditions on the observed candidate set. Neither procedure resamples new model runs.
 
-## Compile the Chinese preprint
+## Compile the English and Chinese papers
 
-Use a full TeX Live installation with XeLaTeX, latexmk, ctex and the fonts listed in [style.tex](../report/style.tex). The 10-page working paper is a revised analysis of the same 480 submissions. It has not been peer reviewed. Its eight tables and two figures are separate from the 45 original archival exhibits, which are retained for reproduction checks. The PDF uses the LaTeX sources in report/ and the generated snippets in report/tables/. Run these commands from the repository root.
+The [English edition](../report/AlphaFinder_W1_W2_EN.pdf) and [Chinese edition](../report/AlphaFinder_W1_W2.pdf) cover the same 480 proposals. Each includes nine tables and two figures. The final three tables group all 61 holdout results by model so that both tasks can be compared on the same page.
 
-~~~sh
+Use a full TeX Live installation with XeLaTeX, latexmk, ctex and the fonts listed in [style.tex](../report/style.tex). Run the following commands from the repository root.
+
+```sh
 python3 scripts/preprint.py --check
 cd report
 latexmk -xelatex -outdir=build -halt-on-error AlphaFinder_W1_W2.tex
-~~~
+latexmk -xelatex -outdir=build -halt-on-error AlphaFinder_W1_W2_EN.tex
+```
 
-To regenerate the numerical snippets from the released CSVs, run `python3 scripts/preprint.py` from the repository root. The check covers the two figures, the model, block, selection and survivor tables and both full holdout tables. The sample and block-length sensitivity tables are typeset in the text and can be checked against [universe.json](../data/universe.json) and [intervals.csv](../study/tables/intervals.csv). The build writes to report/build/. PDF metadata may differ between builds.
+The PDFs appear in `report/build/`. PDF metadata may vary between builds. The standalone TeX archive includes the generated inputs, so only the last three commands are needed after unpacking it.
+
+To regenerate the shared inputs for tables 2–9 and both figures from the published CSVs, run `python3 scripts/preprint.py` at the repository root. The two editions typeset the sample counts in table 1 directly. Check them against [universe.json](../data/universe.json). The 45 original archival exhibits are retained separately for reproduction checks.
 
 ## Optional market replay
 

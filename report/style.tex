@@ -1,35 +1,56 @@
-\usepackage[left=26mm,right=26mm,top=24mm,bottom=25mm,footskip=12mm]{geometry}
+\usepackage[left=29mm,right=29mm,top=26mm,bottom=27mm,footskip=12mm]{geometry}
 \usepackage{amsmath,unicode-math,booktabs,array,caption,tikz}
 \usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
 \usepackage{bookmark}
+\newcommand{\bilingual}[2]{\ifEnglish#2\else#1\fi}
+\ifEnglish
+\hypersetup{pdftitle={Iterative Search by Large Language Models and Out-of-Sample Factor Performance},
+pdfauthor={JIANG JINGZHE 江景哲},pdfsubject={Evidence from 480 US equity factor proposals}}
+\else
 \hypersetup{pdftitle={大语言模型的迭代搜索与因子的样本外表现——来自美股横截面 480 次提案的证据},
 pdfauthor={JIANG JINGZHE 江景哲},pdfsubject={美股横截面因子挖掘与样本外检验}}
+\fi
 \setmainfont[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,BoldItalicFont=LibertinusSerif-BoldItalic.otf,Ligatures=TeX]{LibertinusSerif-Regular.otf}
 \setmathfont{LibertinusMath-Regular.otf}
 \setmonofont[Scale=.93,BoldFont=Inconsolatazi4-Bold.otf]{Inconsolatazi4-Regular.otf}
 \setCJKmainfont[BoldFont=FandolHei-Regular.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
 \setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
 \setCJKmonofont{FandolHei-Regular.otf}
-\ctexset{section={format=\large\bfseries,beforeskip=1.5ex plus .6ex,afterskip=.65ex},
-subsection={format=\normalsize\bfseries,beforeskip=1.15ex plus .5ex,afterskip=.45ex}}
-\linespread{1.19}
+\ctexset{section={format=\Large\bfseries,beforeskip=3.2ex plus .6ex,afterskip=1.2ex},
+subsection={format=\large\bfseries,beforeskip=2.4ex plus .5ex,afterskip=.85ex}}
+\ifEnglish
+\linespread{1.26}
+\setlength{\parindent}{1.4em}
+\else
+\linespread{1.33}
 \setlength{\parindent}{2em}
-\setlength{\parskip}{0pt}
+\fi
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
 \setlength{\emergencystretch}{2em}
-\setlength{\textfloatsep}{13pt plus 4pt minus 3pt}
-\setlength{\intextsep}{12pt plus 3pt minus 2pt}
-\renewcommand{\tablename}{表}
-\renewcommand{\figurename}{图}
-\renewcommand{\refname}{参考文献}
-\captionsetup{font=small,labelsep=quad,labelfont=bf,skip=5pt}
+\setlength{\textfloatsep}{20pt plus 4pt minus 3pt}
+\setlength{\intextsep}{19pt plus 3pt minus 2pt}
+\setlength{\floatsep}{20pt}
+\setlength{\abovedisplayskip}{10pt plus 3pt minus 2pt}
+\setlength{\belowdisplayskip}{10pt plus 3pt minus 2pt}
+\renewcommand{\tablename}{\bilingual{表}{Table}}
+\renewcommand{\figurename}{\bilingual{图}{Figure}}
+\renewcommand{\refname}{\bilingual{参考文献}{References}}
+\captionsetup{font=small,labelsep=quad,labelfont=bf,skip=9pt}
 \captionsetup[table]{position=above}
-\newcommand{\notes}[1]{\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize #1\end{minipage}}
+\newcommand{\notes}[1]{\par\vspace{4pt}\begin{minipage}{\linewidth}\linespread{1.19}\footnotesize #1\end{minipage}}
+\newcommand{\byline}{\vspace{13pt}{\large JIANG JINGZHE\quad 江景哲\par}
+{\small\href{mailto:jiangjingzhe2004@gmail.com}{\texttt{jiangjingzhe2004@gmail.com}}\par}}
+\newenvironment{paperabstract}{\vspace{10pt}\begin{center}\begin{minipage}{.95\linewidth}
+\centering{\large\bfseries\bilingual{摘要}{Abstract}\par}\vspace{5pt}
+\end{minipage}\par\nobreak\begin{minipage}{.95\linewidth}
+\linespread{\bilingual{1.34}{1.24}}\small\noindent\ignorespaces}
+{\end{minipage}\end{center}}
 \newcommand{\ic}{\operatorname{IC}}
 \newcommand{\rank}{\operatorname{rank}}
 \newcommand{\corr}{\operatorname{corr}}
 \newcommand{\clip}{\operatorname{clip}}
 \makeatletter\newcommand{\tbl}[1]{\@@input tables/#1.tex }\makeatother
-\newcommand{\starttable}{\centering\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.06}}
+\newcommand{\starttable}{\centering\linespread{1.18}\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.24}}
 \renewcommand{\topfraction}{.9}
 \renewcommand{\bottomfraction}{.75}
 \renewcommand{\textfraction}{.11}
@@ -38,3 +59,4 @@ subsection={format=\normalsize\bfseries,beforeskip=1.15ex plus .5ex,afterskip=.4
 \widowpenalty=10000
 \raggedbottom
 \pagestyle{plain}
+\input{catalogue}

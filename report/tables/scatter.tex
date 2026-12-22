@@ -1,10 +1,10 @@
-\begin{tikzpicture}[x=23mm,y=10mm,font=\footnotesize]
+\begin{tikzpicture}[x=25mm,y=11mm,font=\footnotesize]
 \draw[->] (0,-2)--(4.45,-2); \draw[->] (0,-2)--(0,4.65);
 \draw[gray,thin] (0,0)--(4.36,0); \draw[dashed] (0,0)--(4.22,4.22);
 \foreach \x in {0,...,4} \draw (\x,-2)--++(0,-.11)node[below]{$\x$};
 \foreach \y in {-2,...,4} \draw (0,\y)--++(-.045,0)node[left]{$\y$};
-\node[rotate=90] at (-.57,1.25){毛年化收益率（\%）};
-\node at (2.2,-2.96){单边 5 bp 对应的年化成本（\%）};
+\node[rotate=90] at (-.57,1.25){\bilingual{毛年化收益率（\%）}{Annualized gross return (\%)}};
+\node at (2.2,-2.96){\bilingual{单边 5 bp 对应的年化成本（\%）}{Annual cost at 5 bp per side (\%)}};
 \draw[draw=black!65,fill=white] (2.3987,1.1874) circle[radius=1.75pt];
 \draw[draw=black!65,fill=white] (3.9775,0.3434) circle[radius=1.75pt];
 \draw[draw=black!65,fill=white] (3.3451,0.9815) circle[radius=1.75pt];

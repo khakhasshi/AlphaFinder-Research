@@ -1,0 +1,82 @@
+\section{Experimental design and sample}
+
+\subsection{Search tasks and feedback}
+
+Each of eight model configurations had a separate history and 30 submissions per task. The momentum task (W1) required at least one rolling window of ten observations or more. The reversal task (W2) had no such minimum. Both allowed only total-return-adjusted closing, high and low prices, dollar volume and the SIC industry code. Every formula had to use the close and could contain at most 12 operator nodes. Each submission included an economic hypothesis and an expression. The model could also identify a parent proposal and describe the revision. The task defined the search domain. Training data determined the trading direction.
+
+Each round provided recent outcomes, reference formulas, contrasting examples and suggested repairs. The scheduler used the run history to suggest what to try next. Every four rounds, it summarized prior experience when enough contrasts were available. A compilation failure could trigger up to two repair requests. Repairs and reflections added to the call count without using a separate submission. A final static rejection or a duplicate consumed one round. Feedback changed the context supplied to the model. Its weights remained fixed.
+
+Seven models resumed their first ten rounds for twenty additional submissions. Fable 5.2 repeated both tasks from empty histories. The two new runs replaced the original pair in full. We kept the earlier runs for comparison only. Names follow archived service identifiers. The log records 611 attempted calls, including 485 proposal requests, 112 reflections and 14 repairs. Five attempts failed. The estimated cost at the archived rates was USD 41.04. The cost per submission varied across models.
+
+\subsection{Universe and sample periods}
+
+On each date, we took the union of the historical S\&P 500, Nasdaq-100 and Russell 2000 constituents. We matched security identifiers to membership intervals. The previous unadjusted close had to be at least USD 5. Average dollar volume over the preceding 20 observations had to reach USD 5 million, with at least five valid observations. We excluded over-the-counter and zero-volume records on the signal date. Industry codes came from the security master, which does not fully trace historical reclassifications.
+
+\begin{table}[htbp]\starttable
+\caption{Daily universe and forward-return observations}\label{tab:panel}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
+Sample & Signal dates & Days & Median $N$ & Stock-days & Valid returns\\\midrule
+L1 Training & 2012-01-03 to 2018-12-31 &1,760&1,417&2,430,386&2,427,438\\
+L2 Validation & 2019-01-02 to 2021-12-31 &757&1,514&1,182,212&1,172,059\\
+L3 Holdout & 2022-01-03 to 2024-06-28 &625&1,591&994,592&985,654\\\bottomrule
+\end{tabular*}
+\notes{Counts precede exclusions for missing formula values. Median $N$ is the median daily number of eligible stocks. The holdout contains 620 signal dates with five-period returns, ending June 21, 2024. The reserve period (L4), starting in July 2024, remained locked for this experiment.}
+\end{table}
+
+Training and validation shared a panel ending in December 2021. The evaluator constructed forward returns before assigning observations to L1 and L2 by signal date. Despite a configured five-day embargo, 9,244 training labels used exit prices from validation. They came from the last six training signal dates and accounted for 0.38\% of valid training labels. This overlap limits the independence of validation. The panel ended before L3, so validation labels used no holdout exit prices.
+
+\section{Measurement and identification}
+
+\subsection{Ranking accuracy and returns}
+
+Let $s_{it}$ be the signal for security $i$ observable after the close on date $t$. Write $O$ and $C$ for adjusted opening and closing prices. Entry occurs at the next open. For a five-period holding horizon, the exit price $P^{\rm out}_{it}$ determines the return
+\begin{equation}
+ R_{it}=\clip\left(\frac{P^{\rm out}_{it}}{O_{i,t+1}}-1,\,-0.95,\,5.00\right),
+ \qquad P^{\rm out}_{it}=
+ \begin{cases}
+ O_{i,t+6},&\text{if available},\\
+ C_{i,t+5},&\text{otherwise}.
+ \end{cases}
+\end{equation}
+Offsets count observations within each security, so a suspension may extend the calendar holding period. We exclude missing or nonpositive entry and exit prices before forming portfolios. This can underrepresent stocks that are difficult to exit. In the holdout, 1,740 observations used the closing-price fallback and ten returns were clipped.
+
+For each daily cross-section with at least 20 eligible stocks, we assign average ranks to ties and calculate the rank information coefficient (IC)
+\begin{equation}
+ \rho_t=\corr_i\bigl(\rank_i s_{it},\rank_i R_{it}\bigr),\qquad
+ d=\begin{cases}1,&\bar\rho_{\rm L1}\ge 0,\\-1,&\bar\rho_{\rm L1}<0,\end{cases}
+ \qquad \ic_t=d\rho_t .
+\end{equation}
+We freeze the sign $d$ after training. We sort stocks into quintiles by $ds_{it}$, invest half the capital long in the highest quintile and half short in the lowest, and equal-weight securities within each leg. The five-period spread is $g_t=(\bar R_{5,t}-\bar R_{1,t})/2$.
+
+For each leg we compute the share of current members absent five observations earlier. Let $u$ be the average of this share across dates and legs. With one-way cost $c$ in basis points (bp), the arithmetic annualized return and break-even cost are
+\begin{equation}\label{eq:cost}
+ A(c)=\frac{252}{5}\bigl(\bar g-2u c\,10^{-4}\bigr),\qquad
+ c_{\rm BE}=\frac{10^4\,\bar g}{2u}\quad (u>0).
+\end{equation}
+We refer to $A(0)$ as gross and $A(5)$ as net. The proxy omits rebalancing due to price drift, stock borrowing fees and market impact. Successive five-period returns overlap, so compounding them daily would count some returns more than once.
+
+\subsection{Development screens and holdout decisions}
+
+Static checks enforce field and operator restrictions, timing, types and consistency under price rescaling. Within a run, the evaluator removes duplicates by hashing the syntax tree without its overall sign. For every previously admitted signal, it averages daily cross-sectional correlations with the candidate and takes the absolute value. The largest such value must be at most 0.70.
+
+Training requires a mean signed IC of at least 0.002, an absolute heteroskedasticity and autocorrelation robust $t$ statistic of at least 1.60 and a break-even cost of at least 1.5 bp per side. The daily turnover proxy $u/5$ cannot exceed 35\% for W1 or 55\% for W2.
+
+Further screens cover size exposure, the large-cap subsample, consistency across years and parameter perturbations. Candidates must pass sample truncation and price adjustment audits and attain a signed validation IC strictly above 0.001. We call a candidate \emph{admitted} once it clears all development screens. Only admitted candidates receive holdout scores. The proposal loop does not feed these scores back to the model.
+
+For formula $j$, the archived evaluator applies the following rule to the mean IC and gross return rounded to four decimal places:
+\begin{equation}\label{eq:pass}
+ P_j=\mathbf{1}\{\overline{\ic}_{j,\rm L3}>0.002,\ A_{j,\rm L3}(0)>0\}.
+\end{equation}
+A \emph{pass} means $P_j=1$. Equation~\eqref{eq:pass} imposes neither a significance threshold nor a net return hurdle. We use unrounded replay series for cost analysis. Rejected proposals count as misses in per-submission success rates. Their unobserved holdout ICs and returns remain missing.
+
+\subsection{Budget truncation and paired inference}
+
+For each run, truncate the sequence at $b\in\{10,20,30\}$ submissions. Among the formulas admitted through round $b$, select the one with the highest mean validation IC. Break ties in favor of the earlier submission. Each run has a fixed weight of $1/16$. An empty run contributes zero to the aggregate score and return. The mean IC therefore averages run-level scores. It is not the cross-sectional correlation of a pooled portfolio. We specified this selection rule retrospectively, using only development information as inputs.
+
+To gauge the effect of having more alternatives, we hold the final 30 submissions and their admission outcomes fixed and sample $b$ without replacement. Rank admitted candidates by the same validation rule. The probability of drawing the candidate ranked $j$ and none ranked above it is
+\begin{equation}\label{eq:random}
+ \Pr(j\text{ selected}\mid b)=\frac{\binom{30-j}{b-1}}{\binom{30}{b}}.
+\end{equation}
+The numerator counts subsets that include candidate $j$ along with $b-1$ of the remaining $30-j$ lower-ranked or rejected proposals. Weighting holdout scores by these probabilities gives the expected score for a random subset. This exercise can draw late formulas at small budgets and preserves order-dependent duplicate and correlation decisions. It measures the scale of a choice-set effect without providing a causal control for feedback.
+
+We use the Newey--West covariance estimator \cite{nw} with five lags for individual ICs and check sensitivity to twenty lags. We apply Benjamini--Hochberg (BH) \cite{bh} and Bonferroni adjustments to the two-sided asymptotic normal tests for all 61 admissions. For budget, task and parent--child comparisons, we resample circular blocks of 20 consecutive signal dates synchronously across formulas. We report the 2.5th and 97.5th percentiles of 10,000 paired differences. The formulas, selection rule and full-sample mean turnover stay fixed, so the intervals capture uncertainty from market dates alone.

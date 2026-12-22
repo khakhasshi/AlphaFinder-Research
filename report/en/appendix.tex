@@ -1,0 +1,31 @@
+\clearpage
+\appendix
+\ctexset{section={name={Appendix\space,},number=\Alph{section}}}
+\section{Screening and inference}\label{app:methods}
+
+\subsection{Additional development screens}
+
+Training requires 500 eligible observations and 30 valid IC dates at minimum. Where available, the S\&P 500 subsample IC must be at least $-0.0005$. The absolute mean daily cross-sectional correlation of the raw signal with log 20-period average dollar volume, a size proxy, must not exceed 0.40. Among training years with at least 40 valid dates, 55\% or more must have a positive annual mean signed IC.
+
+The evaluator truncates the panel at three validation dates and compares historical signals with the full-panel results. It applies two sets of security-specific price rescalings and checks both signal values and missing observations. A text rule multiplies matched integers greater than two by 0.8 and 1.2 and rounds the results. The mean ratio of perturbed to original training IC information ratios must reach 60\%. Each ratio is capped at 1.5. Nonpositive values count as zero. If no perturbation is valid, retention defaults to one. The check covers only parameters matched by the rule.
+
+\subsection{Serial dependence and block length}
+
+Let $x_t=\ic_t$, with $n$ observations, and let $\widehat\gamma_j=n^{-1}\sum_{t=j+1}^n(x_t-\bar x)(x_{t-j}-\bar x)$. For $h\in\{5,20\}$, we use Bartlett weights.
+\begin{equation}
+ \widehat V_h=\widehat\gamma_0+2\sum_{j=1}^h\left(1-\frac{j}{h+1}\right)\widehat\gamma_j,
+ \qquad t_h=\frac{\bar x}{\sqrt{\widehat V_h/n}},\qquad p=2\Phi(-|t_h|).
+\end{equation}
+For $m=61$ ordered probabilities the BH adjustment is $q_{(i)}=\min_{j\geq i}\{1,mp_{(j)}/j\}$. The family covers only candidates scored on L3. It excludes prior model selection and earlier research. Signal dependence may violate the assumptions behind BH.
+
+\begin{table}[htbp]\starttable
+\caption{Block-length sensitivity of the 30-round versus 10-round selection gain}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrcrc@{}}\toprule
+Days & IC gain & 95\% interval & Net gain & 95\% interval\\\midrule
+\tbl{sensitivity}
+\bottomrule
+\end{tabular*}
+\notes{Net gains are in percentage points. Each specification uses 10,000 paired resamples of the same 620 signal dates.}
+\end{table}
+
+\allresults
