@@ -1,0 +1,8 @@
+{
+  "expression": "r = returns(tr_c, 1); vol_w = ts_mean(dollar_vol, 5) / ts_mean(dollar_vol, 20); sig = ts_sum(r, 5) * clip(vol_w, 0.5, 2.0); -winsor_mad(group_zscore(sig, sic_code), 3.0)",
+  "hypothesis": "放量短期反转因子：短期5日累计收益衡量价格过度反应，结合5日相对20日成交额放大倍数（截断防极值干扰）放大流动性冲击与情绪宣泄信号，在行业内做标准化并去极值后取负号，捕捉超跌反弹与超涨回落的均值回归收益。",
+  "l1RankIc": 0.0045,
+  "l1NwT": 2.08,
+  "l1Turnover": 0.155,
+  "l1BreakevenBps": 1.6
+}

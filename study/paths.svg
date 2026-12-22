@@ -1,0 +1,547 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 616" role="img">
+<title>480 proposals by model, task and round</title>
+<rect width="1000" height="616" fill="#f8fafc" rx="12"/>
+<text x="26" y="40" fill="#16314c" font-family="Arial,sans-serif" font-size="24" font-weight="700">480 proposals  /  16 search paths</text>
+<rect x="26" y="61" width="20" height="19" rx="3" fill="#d9e2eb"><title>Rejected</title></rect>
+<text x="54" y="76" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="400">Rejected</text>
+<rect x="185" y="61" width="20" height="19" rx="3" fill="#d47c39"><title>Admitted, failed L3</title></rect>
+<text x="213" y="76" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="400">Admitted, failed L3</text>
+<rect x="422" y="61" width="20" height="19" rx="3" fill="#118476"><title>Passed L3</title></rect>
+<text x="450" y="76" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="400">Passed L3</text>
+<rect x="613" y="61" width="20" height="19" rx="3" fill="#154f91"><title>Passed L3 and positive after 5 bp</title></rect>
+<text x="641" y="76" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="400">Passed L3 and positive after 5 bp</text>
+<text x="218" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">1</text>
+<text x="242" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">2</text>
+<text x="266" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">3</text>
+<text x="290" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">4</text>
+<text x="314" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">5</text>
+<text x="338" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">6</text>
+<text x="362" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">7</text>
+<text x="386" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">8</text>
+<text x="410" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">9</text>
+<text x="434" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">10</text>
+<text x="474" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">11</text>
+<text x="498" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">12</text>
+<text x="522" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">13</text>
+<text x="546" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">14</text>
+<text x="570" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">15</text>
+<text x="594" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">16</text>
+<text x="618" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">17</text>
+<text x="642" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">18</text>
+<text x="666" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">19</text>
+<text x="690" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">20</text>
+<text x="730" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">21</text>
+<text x="754" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">22</text>
+<text x="778" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">23</text>
+<text x="802" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">24</text>
+<text x="826" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">25</text>
+<text x="850" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">26</text>
+<text x="874" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">27</text>
+<text x="898" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">28</text>
+<text x="922" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">29</text>
+<text x="946" y="116" fill="#16314c" font-family="Arial,sans-serif" font-size="13" font-weight="400">30</text>
+<text x="26" y="157" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">GPT-6.3 Astra</text>
+<text x="172" y="145" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="130" width="20" height="19" rx="3" fill="#d47c39"><title>A63-W1-01 FAIL</title></rect>
+<rect x="240" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-03 WEAK_L1_SIGNAL</title></rect>
+<rect x="288" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-06 CROSS_POD_REDUNDANT</title></rect>
+<rect x="360" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-07 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="384" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-09 PARAMETER_CLIFF_FRAGILE</title></rect>
+<rect x="432" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-10 PARAMETER_CLIFF_FRAGILE</title></rect>
+<rect x="472" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-11 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="496" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-12 CROSS_POD_REDUNDANT</title></rect>
+<rect x="520" y="130" width="20" height="19" rx="3" fill="#118476"><title>A63-W1-13 PASS</title></rect>
+<rect x="544" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-16 CROSS_POD_REDUNDANT</title></rect>
+<rect x="616" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-17 CROSS_POD_REDUNDANT</title></rect>
+<rect x="640" y="130" width="20" height="19" rx="3" fill="#154f91"><title>A63-W1-18 PASS</title></rect>
+<rect x="664" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-19 WEAK_L1_SIGNAL</title></rect>
+<rect x="688" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-20 WEAK_L1_SIGNAL</title></rect>
+<rect x="728" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-22 CROSS_POD_REDUNDANT</title></rect>
+<rect x="776" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-24 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="824" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-25 CROSS_POD_REDUNDANT</title></rect>
+<rect x="848" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-26 WEAK_L1_SIGNAL</title></rect>
+<rect x="872" y="130" width="20" height="19" rx="3" fill="#118476"><title>A63-W1-27 PASS</title></rect>
+<rect x="896" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-28 CROSS_POD_REDUNDANT</title></rect>
+<rect x="920" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-29 L2_VAL_SIGN_FLIP</title></rect>
+<rect x="944" y="130" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W1-30 WEAK_L1_SIGNAL</title></rect>
+<text x="172" y="168" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="153" width="20" height="19" rx="3" fill="#154f91"><title>A63-W2-02 PASS</title></rect>
+<rect x="264" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-03 WEAK_L1_SIGNAL</title></rect>
+<rect x="288" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-05 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="336" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-06 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="360" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-07 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="384" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-09 CROSS_POD_REDUNDANT</title></rect>
+<rect x="432" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-10 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="472" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-11 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="496" y="153" width="20" height="19" rx="3" fill="#d47c39"><title>A63-W2-12 FAIL</title></rect>
+<rect x="520" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-13 WEAK_L1_SIGNAL</title></rect>
+<rect x="544" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-14 CROSS_POD_REDUNDANT</title></rect>
+<rect x="568" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="153" width="20" height="19" rx="3" fill="#118476"><title>A63-W2-16 PASS</title></rect>
+<rect x="616" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-17 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="640" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-18 DUPLICATE_DIR_HASH</title></rect>
+<rect x="664" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-19 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="688" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-20 WEAK_L1_SIGNAL</title></rect>
+<rect x="728" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-22 WEAK_L1_SIGNAL</title></rect>
+<rect x="776" y="153" width="20" height="19" rx="3" fill="#118476"><title>A63-W2-23 PASS</title></rect>
+<rect x="800" y="153" width="20" height="19" rx="3" fill="#118476"><title>A63-W2-24 PASS</title></rect>
+<rect x="824" y="153" width="20" height="19" rx="3" fill="#d47c39"><title>A63-W2-25 FAIL</title></rect>
+<rect x="848" y="153" width="20" height="19" rx="3" fill="#118476"><title>A63-W2-26 PASS</title></rect>
+<rect x="872" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-27 CROSS_POD_REDUNDANT</title></rect>
+<rect x="896" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-28 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="920" y="153" width="20" height="19" rx="3" fill="#d47c39"><title>A63-W2-29 FAIL</title></rect>
+<rect x="944" y="153" width="20" height="19" rx="3" fill="#d9e2eb"><title>A63-W2-30 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<text x="26" y="216" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">GPT-6.2 Astra</text>
+<text x="172" y="204" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="189" width="20" height="19" rx="3" fill="#d47c39"><title>A62-W1-02 FAIL</title></rect>
+<rect x="264" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-03 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="288" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-05 SP500_CAPACITY_FLIP</title></rect>
+<rect x="336" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-07 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="384" y="189" width="20" height="19" rx="3" fill="#d47c39"><title>A62-W1-08 FAIL</title></rect>
+<rect x="408" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-10 WEAK_L1_SIGNAL</title></rect>
+<rect x="472" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-11 WEAK_L1_SIGNAL</title></rect>
+<rect x="496" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-12 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="520" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-13 WEAK_L1_SIGNAL</title></rect>
+<rect x="544" y="189" width="20" height="19" rx="3" fill="#d47c39"><title>A62-W1-14 FAIL</title></rect>
+<rect x="568" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-18 WEAK_L1_SIGNAL</title></rect>
+<rect x="664" y="189" width="20" height="19" rx="3" fill="#118476"><title>A62-W1-19 PASS</title></rect>
+<rect x="688" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-20 WEAK_L1_SIGNAL</title></rect>
+<rect x="728" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-22 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="776" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-24 DUPLICATE_DIR_HASH</title></rect>
+<rect x="824" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-25 DUPLICATE_DIR_HASH</title></rect>
+<rect x="848" y="189" width="20" height="19" rx="3" fill="#118476"><title>A62-W1-26 PASS</title></rect>
+<rect x="872" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-27 CROSS_POD_REDUNDANT</title></rect>
+<rect x="896" y="189" width="20" height="19" rx="3" fill="#d47c39"><title>A62-W1-28 FAIL</title></rect>
+<rect x="920" y="189" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W1-29 DUAL_AUDIT_FAILED</title></rect>
+<rect x="944" y="189" width="20" height="19" rx="3" fill="#d47c39"><title>A62-W1-30 FAIL</title></rect>
+<text x="172" y="227" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-01 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="240" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-03 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="288" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-06 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="360" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-07 WEAK_L1_SIGNAL</title></rect>
+<rect x="384" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-08 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="408" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="212" width="20" height="19" rx="3" fill="#118476"><title>A62-W2-10 PASS</title></rect>
+<rect x="472" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-11 WEAK_L1_SIGNAL</title></rect>
+<rect x="496" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-12 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="520" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-13 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="544" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-18 WEAK_L1_SIGNAL</title></rect>
+<rect x="664" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-19 WEAK_L1_SIGNAL</title></rect>
+<rect x="688" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-20 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="728" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-22 WEAK_L1_SIGNAL</title></rect>
+<rect x="776" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-24 WEAK_L1_SIGNAL</title></rect>
+<rect x="824" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-25 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="848" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-26 WEAK_L1_SIGNAL</title></rect>
+<rect x="872" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-27 WEAK_L1_SIGNAL</title></rect>
+<rect x="896" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-28 WEAK_L1_SIGNAL</title></rect>
+<rect x="920" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-29 WEAK_L1_SIGNAL</title></rect>
+<rect x="944" y="212" width="20" height="19" rx="3" fill="#d9e2eb"><title>A62-W2-30 WEAK_L1_SIGNAL</title></rect>
+<text x="26" y="275" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">GPT-6 Astra</text>
+<text x="172" y="263" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="248" width="20" height="19" rx="3" fill="#d47c39"><title>A60-W1-02 FAIL</title></rect>
+<rect x="264" y="248" width="20" height="19" rx="3" fill="#d47c39"><title>A60-W1-03 FAIL</title></rect>
+<rect x="288" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-04 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="312" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-05 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="336" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-07 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="384" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-08 CROSS_POD_REDUNDANT</title></rect>
+<rect x="408" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-10 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="472" y="248" width="20" height="19" rx="3" fill="#118476"><title>A60-W1-11 PASS</title></rect>
+<rect x="496" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-13 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="544" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-15 DUPLICATE_DIR_HASH</title></rect>
+<rect x="592" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-16 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="616" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-17 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="640" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-18 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="664" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-19 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="688" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-20 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="728" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-21 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="752" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-22 DUPLICATE_DIR_HASH</title></rect>
+<rect x="776" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-23 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="800" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-24 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="824" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-25 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="848" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-26 DUPLICATE_DIR_HASH</title></rect>
+<rect x="872" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-27 DUPLICATE_DIR_HASH</title></rect>
+<rect x="896" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-28 DUPLICATE_DIR_HASH</title></rect>
+<rect x="920" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-29 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="944" y="248" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W1-30 DUPLICATE_DIR_HASH</title></rect>
+<text x="172" y="286" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-01 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="240" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-03 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="288" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-04 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="312" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-05 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="336" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-06 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="360" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-07 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="384" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-08 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="408" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-09 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="432" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-10 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="472" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-11 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="496" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="271" width="20" height="19" rx="3" fill="#118476"><title>A60-W2-13 PASS</title></rect>
+<rect x="544" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-18 CROSS_POD_REDUNDANT</title></rect>
+<rect x="664" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-19 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="688" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-20 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="728" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-21 CROSS_POD_REDUNDANT</title></rect>
+<rect x="752" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-22 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="776" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-24 CROSS_POD_REDUNDANT</title></rect>
+<rect x="824" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-25 WEAK_L1_SIGNAL</title></rect>
+<rect x="848" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-26 WEAK_L1_SIGNAL</title></rect>
+<rect x="872" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-27 DUPLICATE_DIR_HASH</title></rect>
+<rect x="896" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-28 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="920" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-29 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="944" y="271" width="20" height="19" rx="3" fill="#d9e2eb"><title>A60-W2-30 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<text x="26" y="334" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">Fable 5.2</text>
+<text x="172" y="322" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="307" width="20" height="19" rx="3" fill="#154f91"><title>F52-W1-02 PASS</title></rect>
+<rect x="264" y="307" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W1-03 FAIL</title></rect>
+<rect x="288" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-07 WEAK_L1_SIGNAL</title></rect>
+<rect x="384" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-08 DUAL_AUDIT_FAILED</title></rect>
+<rect x="408" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-10 DUAL_AUDIT_FAILED</title></rect>
+<rect x="472" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-11 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="496" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-13 CROSS_POD_REDUNDANT</title></rect>
+<rect x="544" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-14 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="568" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-17 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="640" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-18 PARAMETER_CLIFF_FRAGILE</title></rect>
+<rect x="664" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-19 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="688" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-20 WEAK_L1_SIGNAL</title></rect>
+<rect x="728" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-22 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="776" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-24 WEAK_L1_SIGNAL</title></rect>
+<rect x="824" y="307" width="20" height="19" rx="3" fill="#154f91"><title>F52-W1-25 PASS</title></rect>
+<rect x="848" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-26 CROSS_POD_REDUNDANT</title></rect>
+<rect x="872" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-27 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="896" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-28 DUPLICATE_DIR_HASH</title></rect>
+<rect x="920" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-29 WEAK_L1_SIGNAL</title></rect>
+<rect x="944" y="307" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W1-30 WEAK_L1_SIGNAL</title></rect>
+<text x="172" y="345" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-01 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="240" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-03 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="288" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-04 FAIL</title></rect>
+<rect x="312" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-06 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="360" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-07 WEAK_L1_SIGNAL</title></rect>
+<rect x="384" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-08 FAIL</title></rect>
+<rect x="408" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-09 CROSS_POD_REDUNDANT</title></rect>
+<rect x="432" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-10 WEAK_L1_SIGNAL</title></rect>
+<rect x="472" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-11 SP500_CAPACITY_FLIP</title></rect>
+<rect x="496" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-12 FAIL</title></rect>
+<rect x="520" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-13 FAIL</title></rect>
+<rect x="544" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-14 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="568" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-18 FAIL</title></rect>
+<rect x="664" y="330" width="20" height="19" rx="3" fill="#118476"><title>F52-W2-19 PASS</title></rect>
+<rect x="688" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-20 FAIL</title></rect>
+<rect x="728" y="330" width="20" height="19" rx="3" fill="#d47c39"><title>F52-W2-21 FAIL</title></rect>
+<rect x="752" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-22 PARAMETER_CLIFF_FRAGILE</title></rect>
+<rect x="776" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-24 WEAK_L1_SIGNAL</title></rect>
+<rect x="824" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-25 WEAK_L1_SIGNAL</title></rect>
+<rect x="848" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-26 CROSS_POD_REDUNDANT</title></rect>
+<rect x="872" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-27 DUAL_AUDIT_FAILED</title></rect>
+<rect x="896" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-28 DUAL_AUDIT_FAILED</title></rect>
+<rect x="920" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-29 DUAL_AUDIT_FAILED</title></rect>
+<rect x="944" y="330" width="20" height="19" rx="3" fill="#d9e2eb"><title>F52-W2-30 DUPLICATE_DIR_HASH</title></rect>
+<text x="26" y="393" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">Fable 5.1</text>
+<text x="172" y="381" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-02 DUAL_AUDIT_FAILED</title></rect>
+<rect x="264" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-03 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="288" y="366" width="20" height="19" rx="3" fill="#d47c39"><title>F51-W1-04 FAIL</title></rect>
+<rect x="312" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="366" width="20" height="19" rx="3" fill="#d47c39"><title>F51-W1-07 FAIL</title></rect>
+<rect x="384" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-08 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="408" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-09 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="432" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-10 WEAK_L1_SIGNAL</title></rect>
+<rect x="472" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-11 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="496" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-13 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="544" y="366" width="20" height="19" rx="3" fill="#154f91"><title>F51-W1-14 PASS</title></rect>
+<rect x="568" y="366" width="20" height="19" rx="3" fill="#d47c39"><title>F51-W1-15 FAIL</title></rect>
+<rect x="592" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-16 CROSS_POD_REDUNDANT</title></rect>
+<rect x="616" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-18 WEAK_L1_SIGNAL</title></rect>
+<rect x="664" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-19 WEAK_L1_SIGNAL</title></rect>
+<rect x="688" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-20 DUPLICATE_DIR_HASH</title></rect>
+<rect x="728" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-21 PARAMETER_CLIFF_FRAGILE</title></rect>
+<rect x="752" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-22 WEAK_L1_SIGNAL</title></rect>
+<rect x="776" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-24 DUAL_AUDIT_FAILED</title></rect>
+<rect x="824" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-25 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="848" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-26 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="872" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-27 WEAK_L1_SIGNAL</title></rect>
+<rect x="896" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-28 L2_VAL_SIGN_FLIP</title></rect>
+<rect x="920" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-29 L2_VAL_SIGN_FLIP</title></rect>
+<rect x="944" y="366" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W1-30 CROSS_POD_REDUNDANT</title></rect>
+<text x="172" y="404" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-01 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="240" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-03 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="288" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-07 WEAK_L1_SIGNAL</title></rect>
+<rect x="384" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="389" width="20" height="19" rx="3" fill="#118476"><title>F51-W2-10 PASS</title></rect>
+<rect x="472" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-11 WEAK_L1_SIGNAL</title></rect>
+<rect x="496" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-13 WEAK_L1_SIGNAL</title></rect>
+<rect x="544" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-14 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="568" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-15 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="592" y="389" width="20" height="19" rx="3" fill="#d47c39"><title>F51-W2-16 FAIL</title></rect>
+<rect x="616" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-17 CROSS_POD_REDUNDANT</title></rect>
+<rect x="640" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-18 WEAK_L1_SIGNAL</title></rect>
+<rect x="664" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-19 WEAK_L1_SIGNAL</title></rect>
+<rect x="688" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-20 CROSS_POD_REDUNDANT</title></rect>
+<rect x="728" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-22 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="776" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-23 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="800" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-24 WEAK_L1_SIGNAL</title></rect>
+<rect x="824" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-25 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="848" y="389" width="20" height="19" rx="3" fill="#d47c39"><title>F51-W2-26 FAIL</title></rect>
+<rect x="872" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-27 WEAK_L1_SIGNAL</title></rect>
+<rect x="896" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-28 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="920" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-29 WEAK_L1_SIGNAL</title></rect>
+<rect x="944" y="389" width="20" height="19" rx="3" fill="#d9e2eb"><title>F51-W2-30 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<text x="26" y="452" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">Opus 5.5</text>
+<text x="172" y="440" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="425" width="20" height="19" rx="3" fill="#d47c39"><title>O55-W1-01 FAIL</title></rect>
+<rect x="240" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-02 SP500_CAPACITY_FLIP</title></rect>
+<rect x="264" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-03 WEAK_L1_SIGNAL</title></rect>
+<rect x="288" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-04 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="312" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-07 WEAK_L1_SIGNAL</title></rect>
+<rect x="384" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-08 DUAL_AUDIT_FAILED</title></rect>
+<rect x="408" y="425" width="20" height="19" rx="3" fill="#d47c39"><title>O55-W1-09 FAIL</title></rect>
+<rect x="432" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-10 WEAK_L1_SIGNAL</title></rect>
+<rect x="472" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-11 WEAK_L1_SIGNAL</title></rect>
+<rect x="496" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="425" width="20" height="19" rx="3" fill="#118476"><title>O55-W1-13 PASS</title></rect>
+<rect x="544" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-14 CROSS_POD_REDUNDANT</title></rect>
+<rect x="568" y="425" width="20" height="19" rx="3" fill="#d47c39"><title>O55-W1-15 FAIL</title></rect>
+<rect x="592" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-16 CROSS_POD_REDUNDANT</title></rect>
+<rect x="616" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-18 CROSS_POD_REDUNDANT</title></rect>
+<rect x="664" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-19 WEAK_L1_SIGNAL</title></rect>
+<rect x="688" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-20 CROSS_POD_REDUNDANT</title></rect>
+<rect x="728" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-22 CROSS_POD_REDUNDANT</title></rect>
+<rect x="776" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-23 DUPLICATE_DIR_HASH</title></rect>
+<rect x="800" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-24 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="824" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-25 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="848" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-26 WEAK_L1_SIGNAL</title></rect>
+<rect x="872" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-27 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="896" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-28 CROSS_POD_REDUNDANT</title></rect>
+<rect x="920" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-29 WEAK_L1_SIGNAL</title></rect>
+<rect x="944" y="425" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W1-30 CROSS_POD_REDUNDANT</title></rect>
+<text x="172" y="463" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-03 WEAK_L1_SIGNAL</title></rect>
+<rect x="288" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-05 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="336" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-07 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="384" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-09 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="432" y="448" width="20" height="19" rx="3" fill="#118476"><title>O55-W2-10 PASS</title></rect>
+<rect x="472" y="448" width="20" height="19" rx="3" fill="#118476"><title>O55-W2-11 PASS</title></rect>
+<rect x="496" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-12 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="520" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-13 WEAK_L1_SIGNAL</title></rect>
+<rect x="544" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-16 SP500_CAPACITY_FLIP</title></rect>
+<rect x="616" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-18 WEAK_L1_SIGNAL</title></rect>
+<rect x="664" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-19 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="688" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-20 SP500_CAPACITY_FLIP</title></rect>
+<rect x="728" y="448" width="20" height="19" rx="3" fill="#118476"><title>O55-W2-21 PASS</title></rect>
+<rect x="752" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-22 CROSS_POD_REDUNDANT</title></rect>
+<rect x="776" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-23 GATE5_MISSING_DOMAIN_FIELD</title></rect>
+<rect x="800" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-24 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="824" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-25 CROSS_POD_REDUNDANT</title></rect>
+<rect x="848" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-26 WEAK_L1_SIGNAL</title></rect>
+<rect x="872" y="448" width="20" height="19" rx="3" fill="#118476"><title>O55-W2-27 PASS</title></rect>
+<rect x="896" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-28 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="920" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-29 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="944" y="448" width="20" height="19" rx="3" fill="#d9e2eb"><title>O55-W2-30 SP500_CAPACITY_FLIP</title></rect>
+<text x="26" y="511" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">Kimi K3.1</text>
+<text x="172" y="499" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-03 WEAK_L1_SIGNAL</title></rect>
+<rect x="288" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-04 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="312" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-05 WEAK_L1_SIGNAL</title></rect>
+<rect x="336" y="484" width="20" height="19" rx="3" fill="#d47c39"><title>K31-W1-06 FAIL</title></rect>
+<rect x="360" y="484" width="20" height="19" rx="3" fill="#118476"><title>K31-W1-07 PASS</title></rect>
+<rect x="384" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="484" width="20" height="19" rx="3" fill="#d47c39"><title>K31-W1-10 FAIL</title></rect>
+<rect x="472" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-11 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="496" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-12 WEAK_L1_SIGNAL</title></rect>
+<rect x="520" y="484" width="20" height="19" rx="3" fill="#118476"><title>K31-W1-13 PASS</title></rect>
+<rect x="544" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-15 CROSS_POD_REDUNDANT</title></rect>
+<rect x="592" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-17 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="640" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-18 GATE5_WINDOW_TOO_SHORT</title></rect>
+<rect x="664" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-19 DUPLICATE_DIR_HASH</title></rect>
+<rect x="688" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-20 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="728" y="484" width="20" height="19" rx="3" fill="#154f91"><title>K31-W1-21 PASS</title></rect>
+<rect x="752" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-22 WEAK_L1_SIGNAL</title></rect>
+<rect x="776" y="484" width="20" height="19" rx="3" fill="#d47c39"><title>K31-W1-23 FAIL</title></rect>
+<rect x="800" y="484" width="20" height="19" rx="3" fill="#118476"><title>K31-W1-24 PASS</title></rect>
+<rect x="824" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-25 CROSS_POD_REDUNDANT</title></rect>
+<rect x="848" y="484" width="20" height="19" rx="3" fill="#118476"><title>K31-W1-26 PASS</title></rect>
+<rect x="872" y="484" width="20" height="19" rx="3" fill="#118476"><title>K31-W1-27 PASS</title></rect>
+<rect x="896" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-28 WEAK_L1_SIGNAL</title></rect>
+<rect x="920" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-29 DUPLICATE_DIR_HASH</title></rect>
+<rect x="944" y="484" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W1-30 DUPLICATE_DIR_HASH</title></rect>
+<text x="172" y="522" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-03 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="288" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-05 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="336" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-07 WEAK_L1_SIGNAL</title></rect>
+<rect x="384" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-10 WEAK_L1_SIGNAL</title></rect>
+<rect x="472" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-11 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="496" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-12 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="520" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-13 WEAK_L1_SIGNAL</title></rect>
+<rect x="544" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-15 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="592" y="507" width="20" height="19" rx="3" fill="#d47c39"><title>K31-W2-16 FAIL</title></rect>
+<rect x="616" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-18 SP500_CAPACITY_FLIP</title></rect>
+<rect x="664" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-19 SP500_CAPACITY_FLIP</title></rect>
+<rect x="688" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-20 CROSS_POD_REDUNDANT</title></rect>
+<rect x="728" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-21 WEAK_L1_SIGNAL</title></rect>
+<rect x="752" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-22 WEAK_L1_SIGNAL</title></rect>
+<rect x="776" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-24 WEAK_L1_SIGNAL</title></rect>
+<rect x="824" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-25 WEAK_L1_SIGNAL</title></rect>
+<rect x="848" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-26 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="872" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-27 DUPLICATE_DIR_HASH</title></rect>
+<rect x="896" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-28 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="920" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-29 SP500_CAPACITY_FLIP</title></rect>
+<rect x="944" y="507" width="20" height="19" rx="3" fill="#d9e2eb"><title>K31-W2-30 COMPLEXITY_EXCEEDED</title></rect>
+<text x="26" y="570" fill="#16314c" font-family="Arial,sans-serif" font-size="16" font-weight="600">Haiku 5.5</text>
+<text x="172" y="558" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W1</text>
+<rect x="216" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-01 WEAK_L1_SIGNAL</title></rect>
+<rect x="240" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-03 WEAK_L1_SIGNAL</title></rect>
+<rect x="288" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-05 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="336" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-06 WEAK_L1_SIGNAL</title></rect>
+<rect x="360" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-07 SP500_CAPACITY_FLIP</title></rect>
+<rect x="384" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-08 SP500_CAPACITY_FLIP</title></rect>
+<rect x="408" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-10 DUPLICATE_DIR_HASH</title></rect>
+<rect x="472" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-11 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="496" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-12 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="520" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-13 SP500_CAPACITY_FLIP</title></rect>
+<rect x="544" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-14 SP500_CAPACITY_FLIP</title></rect>
+<rect x="568" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-15 SP500_CAPACITY_FLIP</title></rect>
+<rect x="592" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-16 SP500_CAPACITY_FLIP</title></rect>
+<rect x="616" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-17 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="640" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-18 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="664" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-19 SP500_CAPACITY_FLIP</title></rect>
+<rect x="688" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-20 SP500_CAPACITY_FLIP</title></rect>
+<rect x="728" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-21 DUPLICATE_DIR_HASH</title></rect>
+<rect x="752" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-22 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="776" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-23 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="800" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-24 SP500_CAPACITY_FLIP</title></rect>
+<rect x="824" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-25 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="848" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-26 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="872" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-27 DUPLICATE_DIR_HASH</title></rect>
+<rect x="896" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-28 COMPLEXITY_EXCEEDED</title></rect>
+<rect x="920" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-29 WEAK_L1_SIGNAL</title></rect>
+<rect x="944" y="543" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W1-30 DUPLICATE_DIR_HASH</title></rect>
+<text x="172" y="581" fill="#16314c" font-family="Arial,sans-serif" font-size="14" font-weight="400">W2</text>
+<rect x="216" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-01 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="240" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-02 WEAK_L1_SIGNAL</title></rect>
+<rect x="264" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-03 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="288" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-04 WEAK_L1_SIGNAL</title></rect>
+<rect x="312" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-05 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="336" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-06 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="360" y="566" width="20" height="19" rx="3" fill="#d47c39"><title>H55-W2-07 FAIL</title></rect>
+<rect x="384" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-08 WEAK_L1_SIGNAL</title></rect>
+<rect x="408" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-09 WEAK_L1_SIGNAL</title></rect>
+<rect x="432" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-10 WEAK_L1_SIGNAL</title></rect>
+<rect x="472" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-11 WEAK_L1_SIGNAL</title></rect>
+<rect x="496" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-12 CROSS_POD_REDUNDANT</title></rect>
+<rect x="520" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-13 CROSS_POD_REDUNDANT</title></rect>
+<rect x="544" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-14 WEAK_L1_SIGNAL</title></rect>
+<rect x="568" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-15 WEAK_L1_SIGNAL</title></rect>
+<rect x="592" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-16 WEAK_L1_SIGNAL</title></rect>
+<rect x="616" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-17 WEAK_L1_SIGNAL</title></rect>
+<rect x="640" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-18 DUPLICATE_DIR_HASH</title></rect>
+<rect x="664" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-19 DUPLICATE_DIR_HASH</title></rect>
+<rect x="688" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-20 DUPLICATE_DIR_HASH</title></rect>
+<rect x="728" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-21 HIGH_TURNOVER_OR_LOW_BREAKEVEN</title></rect>
+<rect x="752" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-22 WEAK_L1_SIGNAL</title></rect>
+<rect x="776" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-23 WEAK_L1_SIGNAL</title></rect>
+<rect x="800" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-24 WEAK_L1_SIGNAL</title></rect>
+<rect x="824" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-25 DUPLICATE_DIR_HASH</title></rect>
+<rect x="848" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-26 DUPLICATE_DIR_HASH</title></rect>
+<rect x="872" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-27 DUPLICATE_DIR_HASH</title></rect>
+<rect x="896" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-28 WEAK_L1_SIGNAL</title></rect>
+<rect x="920" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-29 DUPLICATE_DIR_HASH</title></rect>
+<rect x="944" y="566" width="20" height="19" rx="3" fill="#d9e2eb"><title>H55-W2-30 DUPLICATE_DIR_HASH</title></rect>
+</svg>

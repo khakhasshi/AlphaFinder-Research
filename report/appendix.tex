@@ -1,0 +1,55 @@
+\sheet{catalog}{附录 A / 分组明细}{16 条搜索路径的完整分母}{每组恰好 30 个提交轮次。静态拒绝包含重复；S2 为进入深度验证的数量。首过轮表示本组第一个最终通过 L3 的候选出现在第几轮。}
+\inputex{units}
+\captionline{表 A1}{请求包括提案、表达式修复、周期反思及网络中断尝试。未产出通过项的组不定义首过轮，而非填成第 30 轮。}
+\topic{按任务拆开每十轮的新增量}
+\inputex{increments}
+\captionline{表 A2}{每行分母为 8 个模型各 10 次提交。通过数是事后对应到该段的计数，不代表模型在中途收到 L3 分数。}
+\bottomnote{关联同一轮的准确方式是“模型代码 + 任务 + 实际提交序号”。例如 O55-W1-13 与 K31-W1-13 属于不同账本。下一页起列出全部晋级项，原始模型标识见第\pageref{pricing}页。}
+
+\sheet{appendixW1}{附录 B / 因子清单\enspace ·\enspace 动量任务}{W1：全部 34 个晋级候选}{按模型和实际轮次排列。方向为作用于原始公式的乘数。L1、L2 和 L3 的 IC 已按训练方向统一；NW $t$、评估夏普、BE 与费后年化均来自 L3。}
+\inputex{allW1}
+\captionline{表 B1}{BE 单位为单边基点；5 bp 后指按平均换手估算的费后算术年化。单元格显示精度与存档可能不同，最终判定始终取原始记录。}
+\bottomnote{模型代码对照见附录 C。Haiku 5.5 在 W1 没有晋级候选。}
+
+\sheet{appendixW2}{附录 B / 因子清单\enspace ·\enspace 反转任务}{W2：全部 27 个晋级候选}{保留所有未通过项，避免只展示幸存者。原始表达式可能自带负号；表中的正方向表示直接使用该表达式，不代表做多高动量股票。}
+\inputex{allW2}
+\captionline{表 B2}{W2 的 L3 通过项为 13 个。K31-W2-16 的存档 IC 恰为 0.0020，严格大于条件未满足；A63-W2-29 的 IC 超过阈值，毛年化却为负。}
+\aside{为什么表中 IC 和夏普会有相反符号？}{IC 是全体股票的排序检验；多空收益对排名两端等权。中间股票排序正确并不保证两端收益为正，反之亦然。原实验要求两项同时过关。}
+\bottomnote{公式与方向见 \texttt{data/admissions.csv}；全体提案见 \texttt{data/trials.csv}。}
+
+\sheet{pricing}{附录 C / 统计与算力}{模型标识、价格与复核公式}{以下使用运行时目录记录的全球推理配置和美元单价，单位为每百万 token。不同模型家族的 token 口径与缓存机制不同。}
+\inputex{prices}
+\captionline{表 C1}{输入、输出、缓存读、缓存写四项分开计价。H55 若请求上下文超过 100,000 tokens，运行器将单价乘以 5。实际支出统计使用请求档案的估算值。}
+\topic{如何复算 IC 的不确定性}
+令 $x_t=IC_t$，$n$ 为有效信号日数，$\bar x$ 为均值。记 $\gamma_j=n^{-1}\sum_{t=j+1}^n(x_t-\bar x)(x_{t-j}-\bar x)$。对 $h=5$ 或 $20$，采用 Bartlett 权重：
+\[
+ \widehat V_h=\gamma_0+2\sum_{j=1}^{h}\left(1-\frac{j}{h+1}\right)\gamma_j,
+ \qquad t_h=\frac{\bar x}{\sqrt{\widehat V_h/n}},\qquad p=2\Phi(-|t_h|).
+\]
+正态近似使用渐近分布，没有有限样本的 Student 自由度。主比较用 $h=5$，双侧未校正 5\% 临界值约为 1.96。校正家族为全部 61 条晋级记录，包括 L3 未过者，未将其余没有 L3 评估的提案补零。
+
+对升序的 $p_{(i)}$，BH 调整为 $q_{(i)}=\min_{j\ge i}\{1,61p_{(j)}/j\}$；Bonferroni 调整为 $\min(1,61p_i)$。这些检验有依赖，BH 的控制条件不一定全部成立，因此同时报告保守的 Bonferroni 和更长滞后诊断。
+
+\topic{时间区块与收益分配}
+对 620 个信号日按 20 日整块有放回抽取，越过结尾从开头继续。每次抽 31 个区块，同一批日期索引用于所有因子，用第 2.5 和 97.5 百分位给出 95\% 区间。随机种子 20261216。组合曲线按期用 $V_{k+1}=V_k(1+g_k-2u c/10^4)$ 复利；组合先对各项的当期调整后收益加权，再复利。
+\bottomnote{区块自助法描述在同一种市场依赖结构下重新抽样的波动。固定公式和选取路径后重抽日期，并未重复执行挖掘流程。}
+
+\sheet{audit}{附录 D / 研究复现}{数据、代码与证据索引}{研究分析以归档结果为准。每份晋级报告都按冻结方向重放，对照存档判定、IC、风险、收益、覆盖率、估算换手和样本规模。}
+\topic{核对顺序}
+\itemline{01\quad 主数据}{对照 16 份结果文件与 SQLite 账本，核查模型、赛道、序号 1 至 30、表达式、状态和 L3 报告。新版 Fable 5.2 在第 23 轮恢复前后的请求完全一致，其他 14 组结果文件的 SHA-256 未变。主表为 480 次提交、\NHash{} 个方向无关哈希、\NAdm{} 个晋级项和 \NPass{} 个通过项。}
+\itemline{02\quad 复算}{冻结版评估器以只读方式运行。\NAdm{} 个 L3 报告逐字段一致；共同的信号日为 2022-01-03 至 2024-06-21。日截面先按收益可得性筛选，故最后 5 个交易日没有五期标签；最后一条信号可用收盘价替代，完整开盘到开盘路径则剔除该信号。}
+\itemline{03\quad 本机排版}{本报告以本机 XeLaTeX、TeX Live 2026 编译，图形由 TikZ 绘制。压缩包包含可独立编译的排版源文件和衍生数据。运行重放脚本还需要本机的冻结日线数据及历史研究引擎。}
+\topic{附带文件与入口}
+{\smalltab\renewcommand{\arraystretch}{1.6}
+\begin{tabularx}{\linewidth}{@{}P{62mm}Y@{}}\toprule
+\afth{路径或文件}&\afth{内容}\\\midrule
+\texttt{data/trials.csv}&所有提交、父子关系、公式、哈希、拦截原因及分段费用。\\
+\texttt{data/admissions.csv}&全部晋级项、原始方向、IC、留出检验和费用敏感性。\\
+\texttt{data/requests.csv}&逐次模型调用的用途、用量、时间与费用；省略请求和响应正文。\\
+\texttt{data/portfolio\_nav.csv}&最早起点的周期末净值与回撤，含单因子和组合。\\
+\texttt{data/rebalance\_phases.csv}&五起点、两种交易成本的分路径结果。\\
+\texttt{data/analysis.json}&汇总指标、各组结果指纹、相关矩阵与选择规则对照。\\
+\texttt{merged\_results.sqlite}&合并库；按模型、任务与试验号关联候选和检验结果。\\
+\texttt{README.md}&主数据目录、复核命令、单位、附表与版本说明。\\\bottomrule
+\end{tabularx}}
+\bottomnote{方法参考：Newey \& West (1987), Econometrica 55, 703--708；Benjamini \& Hochberg (1995), JRSS B 57, 289--300；Politis \& Romano (1992), A Circular Block-Resampling Procedure for Stationary Data。具体参数以本次冻结代码和报告复算脚本为准。}

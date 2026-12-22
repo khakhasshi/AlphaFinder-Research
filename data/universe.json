@@ -1,0 +1,44 @@
+{
+  "L1": {
+    "days": 1760,
+    "start": "2012-01-03",
+    "end": "2018-12-31",
+    "minN": 1028,
+    "maxN": 1689,
+    "medianN": 1417.0,
+    "crossDays": 6,
+    "n": 2430386,
+    "n_valid": 2427438,
+    "fallback": 606,
+    "cross_boundary": 9244,
+    "clipped": 3
+  },
+  "L2": {
+    "days": 757,
+    "start": "2019-01-02",
+    "end": "2021-12-31",
+    "minN": 1392,
+    "maxN": 1911,
+    "medianN": 1514.0,
+    "crossDays": 0,
+    "n": 1182212,
+    "n_valid": 1172059,
+    "fallback": 2040,
+    "cross_boundary": 0,
+    "clipped": 2
+  },
+  "L3": {
+    "days": 625,
+    "start": "2022-01-03",
+    "end": "2024-06-28",
+    "minN": 1448,
+    "maxN": 1773,
+    "medianN": 1591.0,
+    "crossDays": 0,
+    "n": 994592,
+    "n_valid": 985654,
+    "fallback": 1740,
+    "cross_boundary": 0,
+    "clipped": 10
+  }
+}

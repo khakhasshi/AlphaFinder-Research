@@ -1,0 +1,31 @@
+\thispagestyle{empty}\pdfbookmark[0]{实验研究报告}{begin}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.south west)},x=1mm,y=1mm,inner sep=0pt,outer sep=0pt]
+\fill[Deep] (0,0) rectangle (210,297);
+\fill[Surf] (20,271) rectangle (23,280);
+\fill[Mint] (24.4,271) rectangle (27.4,277.5);
+\fill[Sun] (28.8,271) rectangle (31.8,274.8);
+\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{13}{15}\selectfont] at (36,275.2){ALPHAFINDER};
+\node[anchor=east,text=Mint,font=\sffamily\bfseries\fontsize{9.4}{12}\selectfont] at (190,275.2){RESEARCH PAPER\quad /\quad 2026.12};
+\draw[white!30!Deep,line width=.45pt] (20,264)--(190,264);
+\node[anchor=west,text=Mint,font=\sffamily\bfseries\fontsize{11}{16}\selectfont] at (20,242){量化研究\qquad 美国股票\quad /\quad 动量与反转};
+\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{32}{40}\selectfont] at (19,219){大语言模型如何挖掘};
+\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{32}{40}\selectfont] at (19,199){美股横截面因子};
+\node[anchor=west,text=white!83!Deep,font=\sffamily\fontsize{16}{23}\selectfont] at (20,175){八个模型的 480 轮对照实验};
+\node[anchor=west,text=white!65!Deep,font=\sffamily\fontsize{10.2}{14}\selectfont] at (20,162){Factor discovery under a shared evaluation protocol};
+\draw[white!30!Deep] (20,145)--(190,145);
+\foreach \x/\n/\lab in {20/08/个语言模型,80/02/条研究任务,140/30/轮逐次反馈}{
+ \node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{24}{28}\selectfont] at (\x,130){\n};
+ \node[anchor=west,text=white!77!Deep,font=\sffamily\fontsize{10.3}{13}\selectfont] at (\x,117){\lab};}
+\foreach \x in {68,128}{\node[text=Mint,font=\sffamily\fontsize{17}{20}\selectfont] at (\x,126){$\times$};}
+\foreach \row in {0,...,7}{
+ \foreach \col in {0,...,29}{
+  \pgfmathsetmacro{\xo}{20+\col*5.59+(\col>9)*1.6+(\col>19)*1.6}
+  \pgfmathsetmacro{\yo}{95-\row*5.0}
+  \fill[Mint!83!Deep] (\xo,\yo) rectangle +(4.85,1.36);
+  \fill[Sun!82!Deep] (\xo,\yo-1.92) rectangle +(4.85,1.36);}}
+\node[anchor=west,text=white!78!Deep,font=\sffamily\fontsize{8.8}{12}\selectfont] at (20,49){实验设计\quad 每行一模型\qquad\textcolor{Mint}{W1 动量}\quad\textcolor{Sun}{W2 反转}\qquad 每条路径 30 格，每 10 轮分段};
+\draw[white!30!Deep] (20,36)--(190,36);
+\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{10.2}{14}\selectfont] at (20,24){2012.01 — 2024.06\qquad 美股日频\quad /\quad 五日远期收益};
+\node[anchor=east,text=Mint,font=\sffamily\fontsize{9.3}{13}\selectfont] at (190,24){2026 年 12 月 16 日};
+\end{scope}\end{tikzpicture}\null

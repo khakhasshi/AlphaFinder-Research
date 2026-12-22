@@ -1,0 +1,49 @@
+{
+  "trials": [
+    {
+      "rejectCode": "HIGH_TURNOVER_OR_LOW_BREAKEVEN",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "WEAK_L1_SIGNAL",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "HIGH_TURNOVER_OR_LOW_BREAKEVEN",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": null,
+      "status": "ADMITTED"
+    },
+    {
+      "rejectCode": "COMPLEXITY_EXCEEDED",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "WEAK_L1_SIGNAL",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "WEAK_L1_SIGNAL",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "WEAK_L1_SIGNAL",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "WEAK_L1_SIGNAL",
+      "status": "REJECTED"
+    },
+    {
+      "rejectCode": "WEAK_L1_SIGNAL",
+      "status": "REJECTED"
+    }
+  ],
+  "l3Reports": {
+    "F-W2-004": {
+      "status": "PASS"
+    }
+  }
+}

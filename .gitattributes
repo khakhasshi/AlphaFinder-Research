@@ -1,0 +1,6 @@
+*.csv -text
+*.tex -text
+*.json -text
+*.pdf binary
+protocol/src/** -text
+study/*.md -text

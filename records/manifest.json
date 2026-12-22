@@ -1,0 +1,115 @@
+{
+  "createdAt": "2026-12-15T21:38:59.719994+00:00",
+  "models": {
+    "fable5.2": [
+      "global.anthropic.claude-fable-5-2",
+      8,
+      40,
+      0.2,
+      10
+    ],
+    "gpt6.3-astra": [
+      "global.openai.gpt-6.3-astra",
+      8,
+      40,
+      0.4,
+      10
+    ],
+    "gpt6.2-astra": [
+      "global.openai.gpt-6.2-astra",
+      8,
+      40,
+      0.4,
+      10
+    ],
+    "opus5.5": [
+      "global.anthropic.claude-opus-5-5",
+      4,
+      20,
+      0.2,
+      5
+    ],
+    "fable5.1": [
+      "global.anthropic.claude-fable-5-1",
+      10,
+      50,
+      0.25,
+      12.5
+    ],
+    "gpt6-astra": [
+      "global.openai.gpt-6-astra",
+      10,
+      50,
+      1,
+      12.5
+    ],
+    "kimi-k3.1-pro-highspeed": [
+      "global.moonshotai.kimi-k3.1",
+      4,
+      20,
+      0.2,
+      5
+    ],
+    "haiku5.5": [
+      "global.anthropic.claude-haiku-5-5",
+      0.1,
+      0.5,
+      0.01,
+      0.125
+    ]
+  },
+  "roundsPerWorker": 30,
+  "workers": [
+    "W1_MOMENTUM",
+    "W2_REVERSAL"
+  ],
+  "batchSize": 1,
+  "strictCostGate": false,
+  "universe": "BROAD_US",
+  "earlyStopFailures": 30,
+  "automaticFallback": false,
+  "sharedEvaluator": true,
+  "l3OpenedAfterMining": true,
+  "l4Opened": false,
+  "transportDifferences": [
+    "Gemini thinkingBudget=3072/2048 is not supported by these Bedrock models.",
+    "Non-Anthropic models use provider-default reasoning; Anthropic uses adaptive medium.",
+    "Temperature omitted: Astra rejects temperature; all output caps are 8192.",
+    "Transport timeout=300s; recovered proposal parser has one attempt, then fallback is blocked.",
+    "Costs use Bedrock catalog pricing and SDK token counts, not legacy estimates."
+  ],
+  "totals": {
+    "trials": 480,
+    "admitted": 61,
+    "l3Pass": 29,
+    "calls": 611,
+    "estimatedCostUsd": 41.0395057
+  },
+  "inputs": {
+    "us_equity_clean.duckdb": "93bdb533e7327b17c2d0cab3d4fb7dfe9e38c2141b3ad31594e69d8253bd0556",
+    "daily_clean_all.parquet": "401877cde2f183ea5b7bfd04d3c2f742e7914754ec31a2baee1996d7cfbdfb07"
+  },
+  "policy": {
+    "source": "fable52_fresh60_20261216",
+    "policy": "Replace both Fable 5.2 groups as a unit, no best-of-two or inherited trials.",
+    "appliedAt": "2026-12-16T06:31:14+00:00"
+  },
+  "sourceHashes": {
+    "gpt6.3-astra/W1_MOMENTUM": "8cce95095cf2af98c1db942cbf980006919c08092c264319faa4de2595f1e780",
+    "gpt6.3-astra/W2_REVERSAL": "366844f3c55cf17bf0cb44dd64307820cdc50ee00853426d0ed9ccdf0edd5b29",
+    "gpt6.2-astra/W1_MOMENTUM": "5deec26cd4216d60075ec84d44b748b3cce9e617f48e19e50075b3104811c49d",
+    "gpt6.2-astra/W2_REVERSAL": "669675f33f8cfd901d4092f13bbeb6c0b9512c467aa6e3c9320b94fd855dc334",
+    "gpt6-astra/W1_MOMENTUM": "a0b9b61b94013f259dae7b8a60ab039934f49278f1d73342c0bebdc748d74f91",
+    "gpt6-astra/W2_REVERSAL": "3bc1c423a6c62b4d8183ca6bb10ff72276b61b25c984bda268e885fef2b08593",
+    "fable5.2/W1_MOMENTUM": "e3ef4f5aebabe343532a6d37de21a3d69ecd6f0226438ad591bef7e899236b90",
+    "fable5.2/W2_REVERSAL": "cb2f5df0af314e8225d31542bc979dc5979796d5820f3ddd1d83f05d0ea66689",
+    "fable5.1/W1_MOMENTUM": "3eedb5f1edc51ff9d3cbc21d7f82ebc29d7a844ee7ded8f021c6188d363dadc2",
+    "fable5.1/W2_REVERSAL": "ab959803f0f4406345fdd919d6f8a2c62f030a80854caadab573ed0056616f01",
+    "opus5.5/W1_MOMENTUM": "5fbe12641359dcb96048caffbbc9d9a98ee4cf928fad2952afd13043b62b450d",
+    "opus5.5/W2_REVERSAL": "bec48e2ae59e299d19906b593106e578dfe94c6c9681e4fde70d4d8cc4adb2cc",
+    "kimi-k3.1-pro-highspeed/W1_MOMENTUM": "13faae7101e11c07f05a3c50bbb3c338847d39d16939a469aeb3a556e70c5958",
+    "kimi-k3.1-pro-highspeed/W2_REVERSAL": "0f368345c85b1dea348baf780663b3b9126186f5d6a2bb6c7d13fa5234b121fd",
+    "haiku5.5/W1_MOMENTUM": "9998546057a4df38213cc0e3f6c186f8e23858b5d41bd5ca61be1c3c2cf15b01",
+    "haiku5.5/W2_REVERSAL": "e5e1ca6a78a3eca4948c109f81d65c91629a25a705d1c3d9ca1837fdbebeea4b"
+  }
+}
