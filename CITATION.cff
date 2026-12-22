@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this repository and release when using its code or results."
 title: "AlphaFinder-Research"
-version: "0.1.0"
+version: "0.1.1"
 authors:
   - name: "AlphaFinder contributors"
 repository-code: "https://github.com/khakhasshi/AlphaFinder-Research"

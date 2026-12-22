@@ -1,6 +1,6 @@
 # AlphaFinder Research
 
-**English** · [简体中文](README.zh-CN.md)　|　[Paper · 中文 PDF](report/AlphaFinder_W1_W2.pdf) · [Dataset ZIP](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [Reproduce](#reproduce) · [Engine](https://github.com/khakhasshi/AlphaFinder)
+**English** · [简体中文](README.zh-CN.md)　|　[Preprint · 中文 PDF](report/AlphaFinder_W1_W2.pdf) · [Dataset ZIP](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [Reproduce](#reproduce) · [Engine](https://github.com/khakhasshi/AlphaFinder)
 
 [![Checks](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml/badge.svg)](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml)
 [MIT code](LICENSE) · [CC BY 4.0 study](DATA-LICENSE.md)
@@ -74,10 +74,10 @@ uv run --locked pytest -q
 | --- | --- |
 | Identity, ancestry, formulas, directions and verdicts | [16 sanitized groups](records/runs) · [Manifest](records/manifest.json) · [Checksums](SHA256SUMS) |
 | Daily IC, spreads, costs and validation choices | [L3 vectors](data/replay) · [Admitted formulas](data/admissions.csv) · [Data dictionary](docs/data.md) |
-| 30 CSV tables and 45 TeX exhibits | [Analysis](scripts/analyse.py) · [Evolution analysis](evolution.py) · [Paper source](report) |
+| 30 CSV tables, 45 archived exhibits and preprint inputs | [Analysis](scripts/analyse.py) · [Evolution analysis](evolution.py) · [Paper source](report) |
 | Frozen evaluator and optional price-level replay | [Protocol](protocol/src) · [Reproduction guide](docs/reproduction.md) |
 
-The command above replaces generated outputs in `output/`, including `merged_results.sqlite`, a database rebuilt from public tables. Regenerate the bilingual results figures with `python3 scripts/readme_figures.py`. Recalculating signals from prices requires a matching, licensed data snapshot.
+The [10-page preprint](report/AlphaFinder_W1_W2.pdf) reports paired intervals, cost sensitivity and all 61 holdout outcomes. Its [numerical inputs](scripts/preprint.py) are checked separately from the 45 archived exhibits. The command above replaces generated outputs in `output/`, including `merged_results.sqlite`, a database rebuilt from public tables. Regenerate the bilingual results figures with `python3 scripts/readme_figures.py`. Recalculating signals from prices requires a matching, licensed data snapshot.
 
 ## Follow one formula into the engine
 

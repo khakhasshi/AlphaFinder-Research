@@ -1,104 +1,40 @@
-% XeLaTeX / TeX Live. Fonts are all distributed in TeX Live.
-\usepackage[a4paper,left=20mm,right=20mm,top=23mm,bottom=22mm,headheight=24pt,headsep=7mm,footskip=12mm]{geometry}
-\usepackage{amsmath,unicode-math,booktabs,array,tabularx,ragged2e,fancyhdr}
+\usepackage[left=26mm,right=26mm,top=24mm,bottom=25mm,footskip=12mm]{geometry}
+\usepackage{amsmath,unicode-math,booktabs,array,caption,tikz}
+\usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={大语言模型的迭代搜索与因子的样本外表现来自美股横截面 480 次提案的证据},
+pdfauthor={AlphaFinder Research},pdfsubject={工作论文，2026年12月修订}}
+\setmainfont[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,BoldItalicFont=LibertinusSerif-BoldItalic.otf,Ligatures=TeX]{LibertinusSerif-Regular.otf}
 \setmathfont{LibertinusMath-Regular.otf}
-\usepackage[table]{xcolor}
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,positioning}
-\usepackage[unicode=true,pdfencoding=auto]{hyperref}
-\usepackage{bookmark,lastpage}
-\definecolor{Ink}{HTML}{122D3D}
-\definecolor{Deep}{HTML}{0B2332}
-\definecolor{Sea}{HTML}{006E69}
-\definecolor{Surf}{HTML}{10A695}
-\definecolor{Mint}{HTML}{88E1CA}
-\definecolor{Blue}{HTML}{2E67A1}
-\definecolor{Slate}{HTML}{4D6572}
-\definecolor{Rule}{HTML}{D4E0E4}
-\definecolor{Pale}{HTML}{F1F6F7}
-\definecolor{PaleSea}{HTML}{E7F5F1}
-\definecolor{Warm}{HTML}{FBF2E5}
-\definecolor{Amber}{HTML}{AA581D}
-\definecolor{Sun}{HTML}{EDAC65}
-\definecolor{Red}{HTML}{AA4140}
-\definecolor{Grey}{HTML}{A2B5BE}
-\definecolor{Sky}{HTML}{DCECF9}
-\hypersetup{pdftitle={美股横截面因子挖掘：八个大语言模型的480轮对照实验},
- pdfsubject={AlphaFinder 实验研究报告 | 训练、验证与留出检验},
- pdfauthor={AlphaFinder Research},colorlinks=true,linkcolor=Sea,urlcolor=Blue,bookmarksopen=true,bookmarksnumbered=false}
-\setmainfont[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,
- BoldItalicFont=LibertinusSerif-BoldItalic.otf,Ligatures=TeX]{LibertinusSerif-Regular.otf}
-\setsansfont[BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf,
- BoldItalicFont=texgyreheros-bolditalic.otf,Scale=0.92]{texgyreheros-regular.otf}
-\setmonofont[BoldFont=Inconsolatazi4-Bold.otf,Scale=1.02]{Inconsolatazi4-Regular.otf}
-\setCJKmainfont[BoldFont=FandolHei-Bold.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
+\setmonofont[Scale=.93,BoldFont=Inconsolatazi4-Bold.otf]{Inconsolatazi4-Regular.otf}
+\setCJKmainfont[BoldFont=FandolHei-Regular.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
 \setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
 \setCJKmonofont{FandolHei-Regular.otf}
-\linespread{1.02}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{4.5pt}
-\setlength{\fboxsep}{0pt}
+\ctexset{section={format=\large\bfseries,beforeskip=1.5ex plus .6ex,afterskip=.65ex},
+subsection={format=\normalsize\bfseries,beforeskip=1.15ex plus .5ex,afterskip=.45ex}}
+\linespread{1.19}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{2em}
-\setlength{\abovedisplayskip}{4pt}
-\setlength{\belowdisplayskip}{4pt}
-\setlength{\abovedisplayshortskip}{2pt}
-\setlength{\belowdisplayshortskip}{2pt}
-\setlength{\tabcolsep}{3pt}
+\setlength{\textfloatsep}{13pt plus 4pt minus 3pt}
+\setlength{\intextsep}{12pt plus 3pt minus 2pt}
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+\renewcommand{\refname}{参考文献}
+\captionsetup{font=small,labelsep=quad,labelfont=bf,skip=5pt}
+\captionsetup[table]{position=above}
+\newcommand{\notes}[1]{\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize #1\end{minipage}}
+\newcommand{\ic}{\operatorname{IC}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\corr}{\operatorname{corr}}
+\newcommand{\clip}{\operatorname{clip}}
+\makeatletter\newcommand{\tbl}[1]{\@@input tables/#1.tex }\makeatother
+\newcommand{\starttable}{\centering\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.06}}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.75}
+\renewcommand{\textfraction}{.11}
+\renewcommand{\floatpagefraction}{.78}
+\clubpenalty=10000
+\widowpenalty=10000
 \raggedbottom
-\pagestyle{fancy}\fancyhf{}
-\newcommand{\partnamehere}{实验方法}
-\newcommand{\topfont}{\sffamily\fontsize{8.5}{11}\selectfont}
-\newcommand{\figfont}{\sffamily\fontsize{8.3}{10.5}\selectfont}
-\newcommand{\tinyfig}{\sffamily\fontsize{7.2}{9.6}\selectfont}
-\newcommand{\bodyfont}{\rmfamily\fontsize{10.8}{17}\selectfont}
-\fancyhead[L]{{\topfont\bfseries\color{Sea}ALPHAFINDER}\enspace{\topfont\color{Slate}/\enspace QUANTITATIVE RESEARCH}}
-\fancyhead[R]{{\topfont\color{Slate}\partnamehere}}
-\fancyfoot[L]{{\topfont\color{Slate}AF\,·\,26.12\quad /\quad 美股横截面因子研究\quad /\quad W1 + W2}}
-\fancyfoot[R]{{\topfont\color{Ink}\textbf{\thepage}\hspace{3pt}/\hspace{3pt}\pageref*{LastPage}}}
-\renewcommand{\headrule}{\hbox to\headwidth{\color{Rule}\leaders\hrule height .4pt\hfill}}
-\renewcommand{\footrulewidth}{0pt}
-\newcommand{\division}[2]{\expandafter\def\csname div-#1\endcsname{\pdfbookmark[0]{#2}{part-#1}}}
-\division{design}{01 / 因子挖掘流程与回测设置}
-\division{ranking}{02 / 模型对照与迭代过程}
-\division{replacement}{03 / 重新起跑与代表性因子}
-\division{retention}{04 / 样本外证据与成本压力}
-\division{stopping}{05 / 预算、损益与风险}
-\division{spend}{06 / 研究资源与下一步}
-\division{catalog}{附录 / 数据目录、统计与复现}
-\newcommand{\sheet}[4]{\clearpage\renewcommand{\partnamehere}{#2}\phantomsection%
- \ifcsname div-#1\endcsname\csname div-#1\endcsname\fi\pdfbookmark[1]{#3}{bm-#1}\label{#1}%
- {\sffamily\bfseries\color{Sea}\fontsize{9.1}{12}\selectfont #2\par}\vspace{1mm}%
- {\sffamily\bfseries\color{Ink}\fontsize{21.5}{27}\selectfont #3\par}\vspace{1mm}%
- {\sffamily\color{Slate}\fontsize{11}{17}\selectfont #4\par}\vspace{1.7mm}\bodyfont}
-\newcommand{\topic}[1]{\par\vspace{2.4mm}\noindent{\sffamily\bfseries\fontsize{13}{17}\selectfont\color{Ink}#1}\par\nopagebreak[4]}
-\newcommand{\minihead}[1]{{\sffamily\bfseries\fontsize{10.6}{15}\selectfont\color{Sea}#1}}
-\newcommand{\afbold}[1]{{\sffamily\bfseries\color{Ink}#1}}
-\newcommand{\key}[1]{{\sffamily\bfseries\color{Sea}#1}}
-\newcommand{\muted}[1]{{\color{Slate}#1}}
-\newcommand{\numberface}[1]{{\sffamily\bfseries\color{Sea}#1}}
-\newcommand{\id}[1]{{\sffamily\bfseries\color{Blue}#1}}
-\newcommand{\note}[1]{\par\begingroup\fontsize{8.9}{13.5}\selectfont\color{Slate}\noindent #1\par\endgroup}
-\newcommand{\captionline}[2]{\par\vspace{1mm}\begingroup\sffamily\fontsize{8.6}{13}\selectfont\color{Slate}\textbf{\color{Sea}#1}\enspace #2\par\endgroup}
-\newcommand{\bottomnote}[1]{\par\vfill\noindent\textcolor{Rule}{\rule{\linewidth}{.6pt}}\par\vspace{-1.2mm}\note{#1}}
-\newcommand{\aside}[3][PaleSea]{\par\vspace{1.8mm}\noindent\colorbox{#1}{\hspace{4mm}%
- \begin{minipage}{\dimexpr\linewidth-8mm\relax}\vspace{3.2mm}\setlength{\parskip}{2pt}%
- {\sffamily\bfseries\fontsize{10.4}{14}\selectfont\color{Ink}#2\par}%
- {\fontsize{10.2}{15.8}\selectfont\color{Ink}#3\par}\vspace{3.2mm}\end{minipage}\hspace{4mm}}\par}
-\newcommand{\card}[3]{\colorbox{Pale}{\hspace{3mm}\begin{minipage}[t]{47.5mm}\vspace{2.6mm}%
- {\topfont\color{Slate}#1\par}\vspace{.6mm}{\sffamily\bfseries\fontsize{18}{20}\selectfont\color{Sea}#2\par}%
- {\fontsize{8.6}{12}\selectfont\color{Slate}#3\par}\vspace{3mm}\end{minipage}\hspace{3mm}}}
-\newcommand{\three}[3]{\par\noindent#1\hfill#2\hfill#3\par}
-\newcommand{\itemline}[2]{\par\noindent\afbold{#1}\quad #2\par}
-\newcommand{\afth}[1]{\textcolor{Slate}{\bfseries#1}}
-\newcommand{\na}{\textcolor{Grey}{---}}
-\newcommand{\smalltab}{\sffamily\fontsize{9.4}{12.1}\selectfont\renewcommand{\arraystretch}{1.36}\arrayrulecolor{Rule}}
-\newcommand{\densetab}{\sffamily\fontsize{8.45}{11}\selectfont\renewcommand{\arraystretch}{1.38}\arrayrulecolor{Rule}}
-\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
-\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
-\newenvironment{afpic}{\par\noindent\begin{tikzpicture}[x=1mm,y=1mm,font=\figfont,inner sep=0pt,outer sep=0pt,text=Ink,line join=round,line cap=round]}{\end{tikzpicture}\par}
-\newcommand{\cue}[2]{\textcolor{#1}{\rule{2.3mm}{2.3mm}}\hspace{1.1mm}#2}
-\newcommand{\inputex}[1]{\input{exhibits/#1.tex}}
-\newcommand{\rptpage}[2]{\hyperref[#1]{#2\,\textsuperscript{\pageref*{#1}}}}
-\newcommand{\codebox}[1]{\par\begingroup\setlength{\fboxsep}{3.1mm}\noindent\colorbox{Pale}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\ttfamily\fontsize{9.6}{13.5}\selectfont\raggedright #1\end{minipage}}\par\endgroup}
-\newcommand{\bp}{\,\mathrm{bp}}
-\newcommand{\pct}{\%}
+\pagestyle{plain}

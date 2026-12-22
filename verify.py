@@ -181,6 +181,9 @@ def reproduce():
     charts = list((ROOT / "report/exhibits").glob("*.tex"))
     for src in charts:
         ensure(src.read_text() == (TEX / src.name).read_text(), f"{src.name} differs")
+    subprocess.run(
+        [sys.executable, "scripts/preprint.py", "--check"], cwd=ROOT, check=True
+    )
     print(f"Matched {len(tables)} CSV tables and {len(charts)} TeX exhibits.")
 
 

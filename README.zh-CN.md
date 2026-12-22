@@ -1,6 +1,6 @@
 # AlphaFinder Research
 
-[English](README.md) · **简体中文**　|　[32 页论文](report/AlphaFinder_W1_W2.pdf) · [下载数据集](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [复算步骤](#复算步骤) · [研究引擎](https://github.com/khakhasshi/AlphaFinder/blob/main/README.zh-CN.md)
+[English](README.md) · **简体中文**　|　[中文预印本 · 10 页](report/AlphaFinder_W1_W2.pdf) · [下载数据集](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [复算步骤](#复算步骤) · [研究引擎](https://github.com/khakhasshi/AlphaFinder/blob/main/README.zh-CN.md)
 
 [![Checks](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml/badge.svg)](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml)
 [代码 MIT](LICENSE) · [研究成果 CC BY 4.0](DATA-LICENSE.md)
@@ -73,7 +73,7 @@ uv run --locked pytest -q
 ```
 
 - **完整性检查**会核对 [公开文件哈希](SHA256SUMS)、16 条轨迹、模型与任务、逐条表达式、冻结方向、L3 判定和归档 L4 状态。
-- **统计复算**会在 output/ 下重建并比较 30 张 CSV 和 45 个 TeX 图表。输入是脱敏逐轮记录、请求计量、历史 L3 逐日向量和样本统计。输出覆盖同名派生文件，包括可选的 output/merged_results.sqlite。它与原私人账本的字段范围不同。
+- **统计复算**会在 output/ 下重建并比较 30 张 CSV 和原研究归档的 45 个 TeX 图表，并核对[预印本图表输入](scripts/preprint.py)。输入是脱敏逐轮记录、请求计量、历史 L3 逐日向量和样本统计。输出覆盖同名派生文件，包括可选的 output/merged_results.sqlite。它与原私人账本的字段范围不同。
 - **论文编译与历史重放**见[复现指南](docs/reproduction.md)。仅在拥有匹配数据时才能从行情重新计算原指标。无需重新申请模型调用即可复核主要统计。
 
 运行 `python3 scripts/readme_figures.py` 可从已发布的 CSV 重新生成两种语言的结果图。[数据字典](docs/data.md)说明各表如何关联及字段单位。另见[晋级公式](data/admissions.csv)、[日度向量](data/replay)、[逐轮记录](records/runs)和[原始协议](protocol/src)。
@@ -95,6 +95,6 @@ uv run --locked pytest -q
 
 ## 仓库关系和授权
 
-[AlphaFinder](https://github.com/khakhasshi/AlphaFinder) 负责当前引擎、回测与交互界面，可导入本仓库的 [61 条公式](data/admissions.csv)。本仓库独立保留[历史协议](protocol/src)、[论文源码](report)、[逐轮证据](records/runs)与[统计代码](scripts)，两边从 v0.1.0 开始配套发布。
+[AlphaFinder](https://github.com/khakhasshi/AlphaFinder) 负责当前引擎、回测与交互界面，可导入本仓库的 [61 条公式](data/admissions.csv)。本仓库独立保留[历史协议](protocol/src)、[预印本源码](report)、[逐轮证据](records/runs)与[统计代码](scripts)，两边从 v0.1.0 开始配套发布。
 
 代码使用 [MIT](LICENSE)。原创报告与公开数据汇编使用 [CC BY 4.0](DATA-LICENSE.md)。引用请附仓库、版本及修改说明，参见 [CITATION.cff](CITATION.cff)。不包含原始个股行情、账户凭据、请求或响应原文、私有账本。[贡献说明](CONTRIBUTING.md) · [安全说明](SECURITY.md) 研究结果不能推断实盘表现。

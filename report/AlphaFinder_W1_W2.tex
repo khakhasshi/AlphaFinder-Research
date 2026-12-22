@@ -1,11 +1,10 @@
-% Build locally with: latexmk -xelatex -outdir=build -halt-on-error AlphaFinder_W1_W2.tex
-\documentclass[UTF8,11pt,a4paper,fontset=none,heading=false]{ctexart}
+% XeLaTeX, TeX Live. Run latexmk -xelatex -outdir=build AlphaFinder_W1_W2.tex
+\documentclass[UTF8,11pt,a4paper,fontset=none,scheme=plain]{ctexart}
 \input{style}
 \begin{document}
-\color{Ink}\bodyfont
-\inputex{numbers}
 \input{cover}
 \input{method}
 \input{result}
+\input{references}
 \input{appendix}
 \end{document}

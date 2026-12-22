@@ -1,31 +1,25 @@
-\thispagestyle{empty}\pdfbookmark[0]{实验研究报告}{begin}
-\noindent\begin{tikzpicture}[remember picture,overlay]
-\begin{scope}[shift={(current page.south west)},x=1mm,y=1mm,inner sep=0pt,outer sep=0pt]
-\fill[Deep] (0,0) rectangle (210,297);
-\fill[Surf] (20,271) rectangle (23,280);
-\fill[Mint] (24.4,271) rectangle (27.4,277.5);
-\fill[Sun] (28.8,271) rectangle (31.8,274.8);
-\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{13}{15}\selectfont] at (36,275.2){ALPHAFINDER};
-\node[anchor=east,text=Mint,font=\sffamily\bfseries\fontsize{9.4}{12}\selectfont] at (190,275.2){RESEARCH PAPER\quad /\quad 2026.12};
-\draw[white!30!Deep,line width=.45pt] (20,264)--(190,264);
-\node[anchor=west,text=Mint,font=\sffamily\bfseries\fontsize{11}{16}\selectfont] at (20,242){量化研究\qquad 美国股票\quad /\quad 动量与反转};
-\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{32}{40}\selectfont] at (19,219){大语言模型如何挖掘};
-\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{32}{40}\selectfont] at (19,199){美股横截面因子};
-\node[anchor=west,text=white!83!Deep,font=\sffamily\fontsize{16}{23}\selectfont] at (20,175){八个模型的 480 轮对照实验};
-\node[anchor=west,text=white!65!Deep,font=\sffamily\fontsize{10.2}{14}\selectfont] at (20,162){Factor discovery under a shared evaluation protocol};
-\draw[white!30!Deep] (20,145)--(190,145);
-\foreach \x/\n/\lab in {20/08/个语言模型,80/02/条研究任务,140/30/轮逐次反馈}{
- \node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{24}{28}\selectfont] at (\x,130){\n};
- \node[anchor=west,text=white!77!Deep,font=\sffamily\fontsize{10.3}{13}\selectfont] at (\x,117){\lab};}
-\foreach \x in {68,128}{\node[text=Mint,font=\sffamily\fontsize{17}{20}\selectfont] at (\x,126){$\times$};}
-\foreach \row in {0,...,7}{
- \foreach \col in {0,...,29}{
-  \pgfmathsetmacro{\xo}{20+\col*5.59+(\col>9)*1.6+(\col>19)*1.6}
-  \pgfmathsetmacro{\yo}{95-\row*5.0}
-  \fill[Mint!83!Deep] (\xo,\yo) rectangle +(4.85,1.36);
-  \fill[Sun!82!Deep] (\xo,\yo-1.92) rectangle +(4.85,1.36);}}
-\node[anchor=west,text=white!78!Deep,font=\sffamily\fontsize{8.8}{12}\selectfont] at (20,49){实验设计\quad 每行一模型\qquad\textcolor{Mint}{W1 动量}\quad\textcolor{Sun}{W2 反转}\qquad 每条路径 30 格，每 10 轮分段};
-\draw[white!30!Deep] (20,36)--(190,36);
-\node[anchor=west,text=white,font=\sffamily\bfseries\fontsize{10.2}{14}\selectfont] at (20,24){2012.01 — 2024.06\qquad 美股日频\quad /\quad 五日远期收益};
-\node[anchor=east,text=Mint,font=\sffamily\fontsize{9.3}{13}\selectfont] at (190,24){2026 年 12 月 16 日};
-\end{scope}\end{tikzpicture}\null
+\begin{center}
+{\fontsize{18}{24}\selectfont\bfseries 大语言模型的迭代搜索与因子的样本外表现\par}
+\vspace{4pt}
+{\fontsize{14}{20}\selectfont 来自美股横截面 480 次提案的证据\par}
+\vspace{11pt}
+{\large AlphaFinder Research\par}
+\vspace{2pt}
+{\small 2026 年 12 月 22 日\qquad 预印本，未经同行评议\par}
+\end{center}
+\vspace{2pt}
+\begin{center}\begin{minipage}{.92\linewidth}
+\small
+\noindent\textbf{摘\quad 要}\quad
+本文考察延长大语言模型的因子搜索过程能否改善样本外选股表现。八个模型分别在动量和反转任务中各提交 30 条公式，共形成 16 条自适应搜索轨迹。480 次提案中，61 条通过开发期筛选，29 条达到事先设定的留出期标准，6 条在单边 5 个基点的成本假设下仍有正的净年化收益。按每十轮分段，新增通过数依次为 6、11、12，其中费后为正的数量均为 2。若每组仅保留验证期秩相关系数最高的公式，预算从 10 轮增至 30 轮时，留出期平均秩相关系数提高 0.00237，按日期配对的 95\% 区间为 $[0.00080,\,0.00389]$。净年化收益提高 0.39 个百分点，区间为 $[-0.26,\,1.01]$。固定最终候选集后随机扩容也能产生相近的排序改善。因而，增加预算有助于在本样本中选出排序能力较强的信号，但现有设计无法把这一改善单独归因于反馈学习。
+\par\smallskip
+\noindent\textbf{关键词}\quad 大语言模型\quad 因子挖掘\quad 自适应搜索\quad 多重检验\quad 交易成本
+\end{minipage}\end{center}
+
+\section{引言}
+
+一个研究系统连续提出三十条选股公式，最后找到的有效公式通常会比只允许十次尝试时更多。仅凭累计通过数上升，无法判断后续提案的质量是否提高。即使每次尝试都来自相同的分布，研究者也可能因为有了更多备选项而选出更好的公式。若改写又增加了换手，排序预测的改善甚至可能伴随净收益下降。
+
+公式化因子研究可以把搜索目标设为改善一组信号的联合表现\cite{yu}，也可以通过约束表达式的相似性和复杂度来引导语言模型探索\cite{tang}。这两种思路都涉及如何评价追加搜索的价值。多次试验可能使偶然出现的强信号更容易被选中\cite{white,harvey}，而交易成本会改变异常收益的经济解释\cite{novy}。本文因此保留失败提案，并把开发期筛选、留出期判定和成本调整分开报告。
+
+本文从三个角度分析同一批实验。第一，固定每段的提交次数，比较新产生的合格信号。第二，沿模型申报的父子关系，考察修改后是否避免了此前的错误，以及同一公式家族中的预测表现是否改善。第三，在不同预算下按同一验证规则选取一条公式，估计研究人员在当时可得信息下能够获得的结果。三种比较的分母不同，分别对应提案效率、修订效果和筛选收益。
