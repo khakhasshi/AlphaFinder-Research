@@ -1,7 +1,14 @@
 cff-version: 1.2.0
 message: "Please cite this repository and release when using its code or results."
 title: "AlphaFinder-Research"
-version: "0.1.1"
+version: "0.1.2"
 authors:
   - name: "AlphaFinder contributors"
 repository-code: "https://github.com/khakhasshi/AlphaFinder-Research"
+preferred-citation:
+  type: unpublished
+  title: "大语言模型的迭代搜索与因子的样本外表现——来自美股横截面 480 次提案的证据"
+  authors:
+    - family-names: "JIANG"
+      given-names: "JINGZHE"
+  url: "https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.2/AlphaFinder_W1_W2.pdf"
