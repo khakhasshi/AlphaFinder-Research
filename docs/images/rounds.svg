@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 438" width="1080" height="438" role="img">
+<title>New signals per 10 rounds</title>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1080" height="438" fill="#f6f9fc" rx="18"/>
+<rect x="0" y="0" width="1080" height="145" fill="#102940" rx="18"/>
+<rect x="0" y="120" width="1080" height="25" fill="#102940" rx="0"/>
+<text x="40" y="72" font-size="53" fill="#ffffff" font-weight="700" text-anchor="start">480</text>
+<text x="40" y="111" font-size="20" fill="#d0e4f3" font-weight="500" text-anchor="start">Proposals</text>
+<rect x="277" y="30" width="1" height="84" fill="#365068" rx="0"/>
+<text x="302" y="72" font-size="53" fill="#ffffff" font-weight="700" text-anchor="start">61</text>
+<text x="302" y="111" font-size="20" fill="#d0e4f3" font-weight="500" text-anchor="start">Admitted</text>
+<rect x="539" y="30" width="1" height="84" fill="#365068" rx="0"/>
+<text x="564" y="72" font-size="53" fill="#ffffff" font-weight="700" text-anchor="start">29</text>
+<text x="564" y="111" font-size="20" fill="#d0e4f3" font-weight="500" text-anchor="start">L3 passes</text>
+<rect x="801" y="30" width="1" height="84" fill="#365068" rx="0"/>
+<text x="826" y="72" font-size="53" fill="#ffcb69" font-weight="700" text-anchor="start">6</text>
+<text x="826" y="111" font-size="20" fill="#d0e4f3" font-weight="500" text-anchor="start">Pass + net positive¹</text>
+<text x="35" y="193" font-size="25" fill="#183451" font-weight="700" text-anchor="start">New signals per 10 rounds</text>
+<rect x="492" y="177" width="16" height="16" fill="#305bc0" rx="3"/>
+<text x="518" y="192" font-size="19" fill="#183451" font-weight="500" text-anchor="start">L3 passes</text>
+<rect x="690" y="177" width="16" height="16" fill="#007963" rx="3"/>
+<text x="716" y="192" font-size="19" fill="#183451" font-weight="500" text-anchor="start">Pass + net positive¹</text>
+<text x="36" y="244" font-size="19" fill="#183451" font-weight="600" text-anchor="start">Rounds 1–10</text>
+<rect x="203" y="221" width="384" height="14" fill="#305bc0" rx="3"/>
+<text x="597" y="235" font-size="18" fill="#305bc0" font-weight="700" text-anchor="start">6</text>
+<rect x="203" y="240" width="128" height="14" fill="#007963" rx="3"/>
+<text x="341" y="254" font-size="18" fill="#007963" font-weight="700" text-anchor="start">2</text>
+<text x="36" y="298" font-size="19" fill="#183451" font-weight="600" text-anchor="start">Rounds 11–20</text>
+<rect x="203" y="275" width="704" height="14" fill="#305bc0" rx="3"/>
+<text x="917" y="289" font-size="18" fill="#305bc0" font-weight="700" text-anchor="start">11</text>
+<rect x="203" y="294" width="128" height="14" fill="#007963" rx="3"/>
+<text x="341" y="308" font-size="18" fill="#007963" font-weight="700" text-anchor="start">2</text>
+<text x="36" y="352" font-size="19" fill="#183451" font-weight="600" text-anchor="start">Rounds 21–30</text>
+<rect x="203" y="329" width="768" height="14" fill="#305bc0" rx="3"/>
+<text x="981" y="343" font-size="18" fill="#305bc0" font-weight="700" text-anchor="start">12</text>
+<rect x="203" y="348" width="128" height="14" fill="#007963" rx="3"/>
+<text x="341" y="362" font-size="18" fill="#007963" font-weight="700" text-anchor="start">2</text>
+<text x="35" y="413" font-size="18" fill="#475e76" font-weight="500" text-anchor="start">160 proposals per block   •   ¹ Positive annualized spread after 5 bp per side, among L3 passes.</text>
+</g>
+</svg>

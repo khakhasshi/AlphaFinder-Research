@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 462" width="1080" height="462" role="img">
+<title>候选公式如何进入留出检验</title>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1080" height="462" fill="#f6f9fc" rx="18"/>
+<text x="30" y="47" font-size="28" fill="#102940" font-weight="700" text-anchor="start">候选公式如何进入留出检验</text>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8Z" fill="#617d9b"/></marker></defs>
+<defs><marker id="feedback" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8Z" fill="#007963"/></marker></defs>
+<rect x="30" y="78" width="243" height="108" fill="#ffffff" rx="11"/>
+<rect x="30" y="85" width="5" height="94" fill="#007963" rx="2"/>
+<text x="49" y="107" font-size="16" fill="#007963" font-weight="700" text-anchor="start">01   /   W1 + W2</text>
+<text x="49" y="139" font-size="21" fill="#102940" font-weight="700" text-anchor="start">提出候选公式</text>
+<text x="49" y="168" font-size="17" fill="#475e76" font-weight="500" text-anchor="start">8 个模型 × 2 项任务</text>
+<rect x="321" y="78" width="317" height="108" fill="#ffffff" rx="11"/>
+<rect x="321" y="85" width="5" height="94" fill="#007963" rx="2"/>
+<text x="340" y="107" font-size="16" fill="#007963" font-weight="700" text-anchor="start">02   /   L1 + L2</text>
+<text x="340" y="139" font-size="21" fill="#102940" font-weight="700" text-anchor="start">训练与验证筛选</text>
+<text x="340" y="168" font-size="17" fill="#475e76" font-weight="500" text-anchor="start">2012–2021  ·  480 条提案</text>
+<rect x="718" y="78" width="332" height="108" fill="#ffffff" rx="11"/>
+<rect x="718" y="85" width="5" height="94" fill="#305bc0" rx="2"/>
+<text x="737" y="107" font-size="16" fill="#305bc0" font-weight="700" text-anchor="start">03   /   L3</text>
+<text x="737" y="139" font-size="21" fill="#102940" font-weight="700" text-anchor="start">按冻结方向检验</text>
+<text x="737" y="168" font-size="17" fill="#475e76" font-weight="500" text-anchor="start">2022 至 2024 上半年  ·  61 条晋级</text>
+<path d="M274 132h40" stroke="#617d9b" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M640 132h70" stroke="#617d9b" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M478 187V226H149V194" stroke="#007963" stroke-width="2.5" fill="none" marker-end="url(#feedback)"/>
+<text x="310" y="254" font-size="18" fill="#007963" font-weight="600" text-anchor="middle">每组 30 轮内反馈</text>
+<text x="882" y="227" font-size="18" fill="#305bc0" font-weight="600" text-anchor="middle">L3 结果不回传提案环节</text>
+<rect x="30" y="283" width="1020" height="156" fill="#102940" rx="13"/>
+<text x="54" y="317" font-size="16" fill="#86e0cf" font-weight="700" text-anchor="start">离线复算</text>
+<text x="54" y="364" font-size="23" fill="white" font-weight="700" text-anchor="start">公开数据</text>
+<text x="54" y="402" font-size="18" fill="#c3deef" font-weight="500" text-anchor="start">逐轮记录与日度序列</text>
+<text x="389" y="364" font-size="23" fill="white" font-weight="700" text-anchor="start">校验与重建</text>
+<text x="389" y="402" font-size="18" fill="#c3deef" font-weight="500" text-anchor="start">verify.py --reproduce</text>
+<text x="741" y="364" font-size="23" fill="white" font-weight="700" text-anchor="start">核查结果</text>
+<text x="741" y="402" font-size="18" fill="#c3deef" font-weight="500" text-anchor="start">30 张数据表与 45 个图表</text>
+<path d="M306 371h44" stroke="#97b2cc" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M657 371h44" stroke="#97b2cc" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+</g>
+</svg>

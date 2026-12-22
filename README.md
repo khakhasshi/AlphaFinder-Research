@@ -1,17 +1,30 @@
 # AlphaFinder Research
 
+**English** · [简体中文](README.zh-CN.md)　|　[Paper · 中文 PDF](report/AlphaFinder_W1_W2.pdf) · [Dataset ZIP](https://github.com/khakhasshi/AlphaFinder-Research/releases/download/v0.1.0/AlphaFinder-Research-data-v0.1.0.zip) · [Reproduce](#reproduce) · [Engine](https://github.com/khakhasshi/AlphaFinder)
+
 [![Checks](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml/badge.svg)](https://github.com/khakhasshi/AlphaFinder-Research/actions/workflows/checks.yml)
-[研究引擎](https://github.com/khakhasshi/AlphaFinder) · [32 页论文](report/AlphaFinder_W1_W2.pdf) · [逐模型分析](study/evolution.zh-CN.md) · [480 条记录](study/tables/rounds.csv) · [数据字典](docs/data.md)
+[MIT code](LICENSE) · [CC BY 4.0 study](DATA-LICENSE.md)
 
-**大模型在 30 轮反馈后更会挖掘因子吗？** 8 个模型各做 30 轮趋势研究和 30 轮反转研究。每 10 轮新增的留出通过数从 **6 → 11 → 12**，但其中扣除单边 5 bp 后净年化为正的数量始终是 **2 → 2 → 2**。有些模型能修复失败的公式。增加轮次也增加了可供筛选的候选数。现有数据不足以把全部改善归因于反馈学习。
+**Do language models discover better equity factors after 30 rounds of feedback?** Eight models each proposed 30 momentum and 30 reversal signals. Later rounds produced more holdout passes. After a one-way cost of five basis points, just **two passes per ten-round block** stayed positive.
 
-**An open archive of 480 adaptive factor proposals.** Eight model labels, two US equity tasks, 30 rounds each. Of 61 admitted signals, 29 passed the archived holdout screen and six of those remained positive under a 5 bp cost proxy. The [offline workflow](#reproduce) checks the public records and rebuilds the analysis without provider credentials or raw prices.
+8 个模型、2 项任务、480 次提案。每 10 轮新增通过数从 6 个升到 12 个，其中扣费后仍为正的数量始终为 2 个。[查看完整中文解读](README.zh-CN.md)
 
-![每行对应一个模型在一个任务下的 30 次提交。灰色为淘汰，橙色为晋级后未通过，绿色为通过，蓝色为通过且成本后为正。](study/paths.svg)
+![Of 480 proposals, 61 were admitted, 29 passed the holdout and six passed with positive net returns. New passes rose from six to eleven to twelve.](docs/images/rounds.svg)
 
-每格代表一次提交，横向按轮次排列。W1 为动量与趋势，W2 为短期反转。下表的最后一列只统计 L3 通过者中扣费后净年化仍为正的因子。
+Each block contains 160 attempts, including rejected and duplicate proposals. The 29 passes cleared a predictive and gross-return screen. Six of those passed the additional cost test. [Inspect the block counts](study/tables/segments.csv) or [trace every proposal](study/tables/rounds.csv).
 
-| 归档标签 | 晋级 / 60 | W1 通过 | W2 通过 | 总通过 | 5 bp 后为正 |
+## Which tasks suited each model?
+
+![Holdout passes split by momentum and reversal, alongside the number of passes still positive at each cost assumption](docs/images/tasks-costs.svg)
+
+- **Breadth.** GPT-6.3 Astra recorded eight passes across both tasks. Kimi K3.1 had six, all in momentum. Four of Opus 5.5’s five passes came from reversal.
+- **Trading costs.** Raising the one-way cost assumption from 3 to 5 bp reduced the positive count among the 29 passes from 19 to six. At 10 bp the two remaining signals came from the same Fable 5.2 lineage.
+- **Learning.** Individual revisions improved some proposals. One adaptive run per model and task cannot separate feedback effects from extra attempts, selection and chance. The experiment did not update model weights.
+
+<details>
+<summary>Compare all eight models and the 16 search paths</summary>
+
+| Archive label | Admitted / 60 | W1 passes | W2 passes | All passes | Pass + positive at 5 bp |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | GPT-6.3 Astra | 12 | 3 | 5 | 8 | 2 |
 | GPT-6.2 Astra | 8 | 2 | 1 | 3 | 0 |
@@ -21,36 +34,68 @@
 | Opus 5.5 | 8 | 1 | 4 | 5 | 0 |
 | Kimi K3.1 | 10 | 6 | 0 | 6 | 1 |
 | Haiku 5.5 | 1 | 0 | 0 | 0 | 0 |
-| **合计** | **61** | **16** | **13** | **29** | **6** |
+| **Total** | **61** | **16** | **13** | **29** | **6** |
 
-[模型汇总](data/models.csv) · [各轮新增产出](study/tables/segments.csv) · [父子修复](study/tables/pairs.csv) · [按验证集选一个](study/tables/choices.csv) · [成本敏感性](data/stress.csv)
+![One tile per proposal, ordered by round for each model and task](study/paths.svg)
+
+W1 covers momentum and trend, W2 covers short-term reversal. Each row runs from round 1 to 30. [Model totals](data/models.csv) · [Lineage pairs](study/tables/pairs.csv) · [Selection by validation IC](study/tables/choices.csv) · [Cost grid](data/stress.csv) · [In-depth analysis in Chinese](study/evolution.zh-CN.md)
+
+</details>
+
+## Experiment design
+
+![The 30-round feedback loop uses L1 and L2, then admitted formulas receive L3 evaluation. The archive supports offline statistical reproduction.](docs/images/architecture.svg)
+
+| Stage | Dates | Role |
+| --- | --- | --- |
+| L1 · Training | 2012–2018 | Screen signals and fix the direction |
+| L2 · Validation | 2019–2021 | Inform selection and subsequent proposals |
+| L3 · Holdout | 2022-01-03 to 2024-06-28 | Score admitted formulas over 620 usable signal dates |
+| L4 · Reserve | From 2024-07-01 | Remained locked for this cohort |
+
+A pass requires archived rank information coefficient (Rank IC) above 0.002 and positive gross annualized spread in the frozen direction. The 419 rejected proposals have no L3 score. The cost model uses turnover as a proxy and excludes market impact and borrow fees.
+
+**Limits on interpretation.** On the last six L1 signal days, 9,244 forward labels crossed into L2. Seven models resumed after ten rounds. Both Fable 5.2 paths were replaced with fresh 30-round runs. Researchers had seen some holdout results. Model names reflect archived identifiers. The [611 request attempts](data/requests.csv) include five failures and an estimated total cost of USD 41.04 at the archived rates.
 
 ## Reproduce
 
-Use Python 3.11+ for the integrity check. For the complete analysis use uv with Python 3.14. After installing dependencies, the workflow runs locally without any network requests.
+Python 3.11+ can verify the public archive with the standard library. For the full analysis, install [uv](https://docs.astral.sh/uv/) and use Python 3.14. Once dependencies are installed, statistical reproduction runs offline without raw prices or provider credentials.
 
-~~~sh
+```sh
 git clone https://github.com/khakhasshi/AlphaFinder-Research.git
 cd AlphaFinder-Research
 python3 verify.py
 uv sync --locked --python 3.14
 uv run --locked python verify.py --reproduce --sqlite
 uv run --locked pytest -q
-~~~
+```
 
-- **完整性检查**会核对 [公开文件哈希](SHA256SUMS)、16 条轨迹、模型与任务、逐条表达式、冻结方向、L3 判定和归档 L4 状态。
-- **统计复算**会在 output/ 下重建并比较 30 张 CSV 和 45 个 TeX 图表。输入是脱敏逐轮记录、请求计量、历史 L3 逐日向量和样本统计。输出覆盖同名派生文件，包括可选的 output/merged_results.sqlite。它与原私人账本的字段范围不同。
-- **论文编译与历史重放**见[复现指南](docs/reproduction.md)。仅在拥有匹配数据时才能从行情重新计算原指标。无需重新申请模型调用即可复核主要统计。
+| What you can check | Where to look |
+| --- | --- |
+| Identity, ancestry, formulas, directions and verdicts | [16 sanitized groups](records/runs) · [Manifest](records/manifest.json) · [Checksums](SHA256SUMS) |
+| Daily IC, spreads, costs and validation choices | [L3 vectors](data/replay) · [Admitted formulas](data/admissions.csv) · [Data dictionary](docs/data.md) |
+| 30 CSV tables and 45 TeX exhibits | [Analysis](scripts/analyse.py) · [Evolution analysis](evolution.py) · [Paper source](report) |
+| Frozen evaluator and optional price-level replay | [Protocol](protocol/src) · [Reproduction guide](docs/reproduction.md) |
 
-## 如何解读
+The command above replaces generated outputs in `output/`, including `merged_results.sqlite`, a database rebuilt from public tables. Regenerate the bilingual results figures with `python3 scripts/readme_figures.py`. Recalculating signals from prices requires a matching, licensed data snapshot.
 
-1. L1 使用 2012–2018 年，L2 使用 2019–2021 年并参与筛选。L1 最后 6 个信号日有 9,244 条标签跨到 L2。原协议存在这一限制。
-2. L3 为 2022-01-03 至 2024-06-28，共 620 个有效信号日。冻结方向后，以存档 Rank IC 大于 0.002 且毛年化大于 0 为通过条件。419 条未晋级记录没有 L3 观测。该批次没有解锁 L4。
-3. 每个模型每项任务只有一条自适应轨迹。七个模型先做 10 轮再续跑 20 轮，Fable 5.2 的两组都用新的 30 轮完整替换。研究人员曾查看部分留出结果。模型名称沿用档案，历史表现不能推断其他服务版本的能力。
-4. 共记录 611 次调用尝试，含 5 次失败。按归档费率估算约 41.04 美元。5 bp 为单边换手成本假设，未覆盖借券和真实冲击。结果用于研究，不能据此推断实盘表现。
+## Follow one formula into the engine
 
-## 仓库关系和授权
+[Trial A63-W1-13](data/replay/A63-W1-13.json) passed L3 with Rank IC **0.00503** and a gross annualized spread of **+0.51%**. Its break-even cost was only **1.17 bp** per side. The 5 bp estimate reduced its annualized spread to **−1.68%**.
 
-[AlphaFinder](https://github.com/khakhasshi/AlphaFinder) 负责当前引擎、回测与交互界面，可导入本仓库的 [61 条公式](data/admissions.csv)。本仓库独立保留[历史协议](protocol/src)、[论文源码](report)、[逐轮证据](records/runs)与[统计代码](scripts)，两边从 v0.1.0 开始配套发布。
+The [companion engine](https://github.com/khakhasshi/AlphaFinder#try-an-archived-formula) imports this formula with its original negative direction. The screenshots show that workflow on **synthetic prices**. The numbers above come from the historical archive.
 
-代码使用 [MIT](LICENSE)。原创报告与公开数据汇编使用 [CC BY 4.0](DATA-LICENSE.md)。引用请附仓库、版本及修改说明，参见 [CITATION.cff](CITATION.cff)。不包含原始个股行情、账户凭据、请求或响应原文、私有账本。[贡献说明](CONTRIBUTING.md) · [安全说明](SECURITY.md)
+![Imported trial A63-W1-13 in the companion engine, with synthetic factor diagnostics and charts](docs/images/diagnosis.png)
+
+<details>
+<summary>See the imported formula and its dependency graph</summary>
+
+![The compiler displays the expression for A63-W1-13 after applying its frozen direction](docs/images/imported.png)
+
+</details>
+
+## Use and citation
+
+[MIT](LICENSE) covers code. [CC BY 4.0](DATA-LICENSE.md) covers original study materials and public compilations. Please cite the [release](CITATION.cff) and describe changes. Raw stock prices, provider transcripts, credentials and private ledgers are excluded. The historical results do not establish live trading performance.
+
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Paired engine release](https://github.com/khakhasshi/AlphaFinder/releases/tag/v0.1.0)

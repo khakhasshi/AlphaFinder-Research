@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 488" width="1080" height="488" role="img">
+<title>Holdout passes by task</title>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1080" height="488" fill="#f6f9fc" rx="18"/>
+<text x="34" y="49" font-size="26" fill="#183451" font-weight="700" text-anchor="start">Holdout passes by task</text>
+<text x="34" y="82" font-size="18" fill="#475e76" font-weight="500" text-anchor="start">30 proposals per task and model</text>
+<text x="615" y="49" font-size="26" fill="#183451" font-weight="700" text-anchor="start">Cost sensitivity</text>
+<text x="615" y="82" font-size="18" fill="#475e76" font-weight="500" text-anchor="start">Positive after costs among 29 passes</text>
+<rect x="582" y="28" width="1" height="430" fill="#d5e1ec" rx="0"/>
+<rect x="35" y="110" width="16" height="16" fill="#305bc0" rx="3"/>
+<text x="61" y="125" font-size="18" fill="#183451" font-weight="600" text-anchor="start">W1   Momentum</text>
+<rect x="291" y="110" width="16" height="16" fill="#007963" rx="3"/>
+<text x="317" y="125" font-size="18" fill="#183451" font-weight="600" text-anchor="start">W2   Reversal</text>
+<text x="34" y="171" font-size="18" fill="#183451" font-weight="600" text-anchor="start">GPT-6.3 Astra</text>
+<rect x="204" y="152" width="108" height="26" fill="#305bc0" rx="3"/>
+<text x="258" y="171" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<rect x="312" y="152" width="180" height="26" fill="#007963" rx="3"/>
+<text x="402" y="171" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<text x="536" y="171" font-size="19" fill="#183451" font-weight="700" text-anchor="end">8</text>
+<text x="34" y="210" font-size="18" fill="#183451" font-weight="600" text-anchor="start">Kimi K3.1</text>
+<rect x="204" y="191" width="216" height="26" fill="#305bc0" rx="3"/>
+<text x="312" y="210" font-size="17" fill="white" font-weight="700" text-anchor="middle">6</text>
+<text x="536" y="210" font-size="19" fill="#183451" font-weight="700" text-anchor="end">6</text>
+<text x="34" y="249" font-size="18" fill="#183451" font-weight="600" text-anchor="start">Opus 5.5</text>
+<rect x="204" y="230" width="36" height="26" fill="#305bc0" rx="3"/>
+<text x="222" y="249" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="240" y="230" width="144" height="26" fill="#007963" rx="3"/>
+<text x="312" y="249" font-size="17" fill="white" font-weight="700" text-anchor="middle">4</text>
+<text x="536" y="249" font-size="19" fill="#183451" font-weight="700" text-anchor="end">5</text>
+<text x="34" y="288" font-size="18" fill="#183451" font-weight="600" text-anchor="start">GPT-6.2 Astra</text>
+<rect x="204" y="269" width="72" height="26" fill="#305bc0" rx="3"/>
+<text x="240" y="288" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<rect x="276" y="269" width="36" height="26" fill="#007963" rx="3"/>
+<text x="294" y="288" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="536" y="288" font-size="19" fill="#183451" font-weight="700" text-anchor="end">3</text>
+<text x="34" y="327" font-size="18" fill="#183451" font-weight="600" text-anchor="start">Fable 5.2</text>
+<rect x="204" y="308" width="72" height="26" fill="#305bc0" rx="3"/>
+<text x="240" y="327" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<rect x="276" y="308" width="36" height="26" fill="#007963" rx="3"/>
+<text x="294" y="327" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="536" y="327" font-size="19" fill="#183451" font-weight="700" text-anchor="end">3</text>
+<text x="34" y="366" font-size="18" fill="#183451" font-weight="600" text-anchor="start">GPT-6 Astra</text>
+<rect x="204" y="347" width="36" height="26" fill="#305bc0" rx="3"/>
+<text x="222" y="366" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="240" y="347" width="36" height="26" fill="#007963" rx="3"/>
+<text x="258" y="366" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="536" y="366" font-size="19" fill="#183451" font-weight="700" text-anchor="end">2</text>
+<text x="34" y="405" font-size="18" fill="#183451" font-weight="600" text-anchor="start">Fable 5.1</text>
+<rect x="204" y="386" width="36" height="26" fill="#305bc0" rx="3"/>
+<text x="222" y="405" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="240" y="386" width="36" height="26" fill="#007963" rx="3"/>
+<text x="258" y="405" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<text x="536" y="405" font-size="19" fill="#183451" font-weight="700" text-anchor="end">2</text>
+<text x="34" y="444" font-size="18" fill="#183451" font-weight="600" text-anchor="start">Haiku 5.5</text>
+<text x="536" y="444" font-size="19" fill="#183451" font-weight="700" text-anchor="end">0</text>
+<text x="615" y="125" font-size="18" fill="#475e76" font-weight="600" text-anchor="start">One-way cost</text>
+<text x="615" y="172" font-size="18" fill="#526f93" font-weight="700" text-anchor="start">0 bp</text>
+<rect x="704" y="152" width="290" height="25" fill="#e6edf4" rx="3"/>
+<rect x="704" y="152" width="290" height="25" fill="#526f93" rx="3"/>
+<text x="1042" y="172" font-size="19" fill="#526f93" font-weight="700" text-anchor="end">29</text>
+<text x="615" y="222" font-size="18" fill="#526f93" font-weight="700" text-anchor="start">1.5 bp</text>
+<rect x="704" y="202" width="290" height="25" fill="#e6edf4" rx="3"/>
+<rect x="704" y="202" width="240" height="25" fill="#526f93" rx="3"/>
+<text x="1042" y="222" font-size="19" fill="#526f93" font-weight="700" text-anchor="end">24</text>
+<text x="615" y="272" font-size="18" fill="#526f93" font-weight="700" text-anchor="start">3 bp</text>
+<rect x="704" y="252" width="290" height="25" fill="#e6edf4" rx="3"/>
+<rect x="704" y="252" width="190" height="25" fill="#526f93" rx="3"/>
+<text x="1042" y="272" font-size="19" fill="#526f93" font-weight="700" text-anchor="end">19</text>
+<text x="615" y="322" font-size="18" fill="#007963" font-weight="700" text-anchor="start">5 bp</text>
+<rect x="704" y="302" width="290" height="25" fill="#e6edf4" rx="3"/>
+<rect x="704" y="302" width="60" height="25" fill="#007963" rx="3"/>
+<text x="1042" y="322" font-size="19" fill="#007963" font-weight="700" text-anchor="end">6</text>
+<text x="615" y="372" font-size="18" fill="#526f93" font-weight="700" text-anchor="start">10 bp</text>
+<rect x="704" y="352" width="290" height="25" fill="#e6edf4" rx="3"/>
+<rect x="704" y="352" width="20" height="25" fill="#526f93" rx="3"/>
+<text x="1042" y="372" font-size="19" fill="#526f93" font-weight="700" text-anchor="end">2</text>
+<text x="615" y="422" font-size="18" fill="#526f93" font-weight="700" text-anchor="start">15 bp</text>
+<rect x="704" y="402" width="290" height="25" fill="#e6edf4" rx="3"/>
+<rect x="704" y="402" width="20" height="25" fill="#526f93" rx="3"/>
+<text x="1042" y="422" font-size="19" fill="#526f93" font-weight="700" text-anchor="end">2</text>
+<text x="615" y="461" font-size="17" fill="#475e76" font-weight="500" text-anchor="start">Turnover proxy, excluding impact and borrow.</text>
+</g>
+</svg>
